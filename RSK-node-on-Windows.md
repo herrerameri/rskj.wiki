@@ -1,10 +1,15 @@
 Here you have the steps to compile and run a RSK node on Windows. 
+
 This page is organized in this way:
 
 [Pre-requisites](#pre-requisites)
+
 [Get the source code (RskJ)](#get-the-source-code-(rskj))
+
 [Get external dependencies](#get-external-dependencies)
+
 [Ensure the security chain](#ensure-the-security-chain)
+
 [Compiling and running the node](#compiling-and-running-the-node)
 
 ## Pre-requisites
@@ -18,7 +23,7 @@ First of all, you will need to install:
 | IntelliJ IDEA |  [IntelliJ IDEA](https://www.jetbrains.com/idea/#chooseYourEdition) |
 
 
-## 2. Get the source code (RskJ)
+## Get the source code (RskJ)
 Using the installed command-line tool Git, you need to retrieve (or clone) the RskJ Github source code from [here](https://github.com/rsksmart/rskj).
 
 Run this command on Git command line:
@@ -26,13 +31,13 @@ Run this command on Git command line:
 git clone --recursive https://github.com/rsksmart/rskj.git
 ```
 
-## 3. Get external dependencies
+## Get external dependencies
 You also need to download [this]() .bat file, in next steps you will use it. 
 
-## 4. Ensure the security chain
+## Ensure the security chain
 Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 
-## 5. Compiling and running the node
+## Compiling and running the node
 After opening IDEA we need to load the RskJ project, this can be done by using the *Import project* option in IDEA.
 
 To do that follow the next steps:
