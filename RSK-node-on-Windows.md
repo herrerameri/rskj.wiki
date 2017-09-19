@@ -4,7 +4,7 @@ This page is organized in this way:
 
 [Pre-requisites](#pre-requisites)
 
-[Get the source code (RskJ)](#get-the-source-code-(rskj))
+[Get the source code](#get-the-source-code)
 
 [Get external dependencies](#get-external-dependencies)
 
@@ -23,7 +23,7 @@ First of all, you will need to install:
 | IntelliJ IDEA |  [IntelliJ IDEA](https://www.jetbrains.com/idea/#chooseYourEdition) |
 
 
-## Get the source code (RskJ)
+## Get the source code 
 Using the installed command-line tool Git, you need to retrieve (or clone) the RskJ Github source code from [here](https://github.com/rsksmart/rskj).
 
 Run this command on Git command line:
