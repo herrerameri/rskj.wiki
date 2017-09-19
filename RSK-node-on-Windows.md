@@ -41,7 +41,7 @@ To do that follow the next steps:
 - Browse the RskJ downloaded code and select *Import project from external model* -> *Gradle*
 - Within the dialog select *Use default gradle wrapper* and then press *Finish*.
 
-![img](img/howToInstallAndRun/IdeaRskJWelcome.png)
+![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/IdeaRskJWelcome.png)
 
 
 ### IDEA Build/Run configuration
@@ -51,11 +51,11 @@ Part of the configuration information that needs to be provided is related to th
 
 Next step is to create a new configuration profile on IDEA, that can be done by clicking on *Run* -> *Edit Configurations* or as shown in the following picture:
 
-![img](img/howToInstallAndRun/EditConfigs.png)
+![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/EditConfigs.png)
 
 Then set the options as shown below:
 
-![img](img/howToInstallAndRun/AddNewConfig.png)
+![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/AddNewConfig.png)
 
 - Main Class: co.rsk.Start
 - VM Options: -Drsk.conf.file=/path/to/rsk-sample.conf
@@ -66,10 +66,10 @@ Then set the options as shown below:
 
 We are ready to run the node using IDEA, just press the *Start* button at the right of the configuration we've just created.
 
-![img](img/howToInstallAndRun/Run.png)
+![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/Run.png)
 
 If everything is OK you should see the debug information like that
 
-![img](img/howToInstallAndRun/Running.png)
+![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/Running.png)
 
 And yes! Congratulations! Now you're running a local RSK node :)
