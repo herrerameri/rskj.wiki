@@ -1,0 +1,76 @@
+# RSK node on Windows
+Here you have the steps to compile and run a RSK node on Windows. 
+This page is organized in this way:
+
+1. Pre-requisites
+2. Get the source code (RskJ)
+3. Get external dependencies
+4. Ensure the security chain
+5. Compiling and running the node
+
+## 1. Pre-requisites
+First of all, you will need to install:
+
+
+| Dependency        | Link           | Details|
+| ------------- |:-------------:|:-------------:|
+|Git for Windows|[Git](https://git-scm.com/download/win)|
+|Java JDK 8 |  [Java 8 JDK](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) |[JAVA_HOME](https://docs.oracle.com/cd/E19509-01/820-3208/inst_cli_jdk_javahome_t/) variable needs to be set.|
+| IntelliJ IDEA |  [IntelliJ IDEA](https://www.jetbrains.com/idea/#chooseYourEdition) |
+
+
+## 2. Get the source code (RskJ)
+Using the installed command-line tool Git, you need to retrieve (or clone) the RskJ Github source code from [here](https://github.com/rsksmart/rskj).
+
+Run this command on Git command line:
+```
+git clone --recursive https://github.com/rsksmart/rskj.git
+```
+
+## 3. Get external dependencies
+You also need to download [this]() .bat file, in next steps you will use it. 
+
+## 4. Ensure the security chain
+Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
+
+## 5. Compiling and running the node
+After opening IDEA we need to load the RskJ project, this can be done by using the *Import project* option in IDEA.
+
+To do that follow the next steps:
+
+- Go to *File* -> *New* -> *Project from Existing Sources...*
+- Browse the RskJ downloaded code and select *Import project from external model* -> *Gradle*
+- Within the dialog select *Use default gradle wrapper* and then press *Finish*.
+
+![img](img/howToInstallAndRun/IdeaRskJWelcome.png)
+
+
+### IDEA Build/Run configuration
+
+We need to create a new configuration profile to run the node from IDEA.
+Part of the configuration information that needs to be provided is related to the node itself, you can find a sample configuration file on: /classes/production/rskj-core/config/rsk-sample.conf. Some settings need to be initialized and you can learn to do that [here](https://github.com/rsksmart/rskj/wiki/How-to-initialize-RSK-node-configuration-file-settings).
+
+Next step is to create a new configuration profile on IDEA, that can be done by clicking on *Run* -> *Edit Configurations* or as shown in the following picture:
+
+![img](img/howToInstallAndRun/EditConfigs.png)
+
+Then set the options as shown below:
+
+![img](img/howToInstallAndRun/AddNewConfig.png)
+
+- Main Class: co.rsk.Start
+- VM Options: -Drsk.conf.file=/path/to/rsk-sample.conf
+- Working directory: /path/to/code/rskJ
+- Use classpath of module: rskj-core_main
+
+### Running the node
+
+We are ready to run the node using IDEA, just press the *Start* button at the right of the configuration we've just created.
+
+![img](img/howToInstallAndRun/Run.png)
+
+If everything is OK you should see the debug information like that
+
+![img](img/howToInstallAndRun/Running.png)
+
+And yes! Congratulations! Now you're running a local RSK node :)
