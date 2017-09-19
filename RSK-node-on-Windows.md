@@ -32,7 +32,9 @@ git clone --recursive https://github.com/rsksmart/rskj.git
 ```
 
 ## Get external dependencies
-You also need to download [this]() .bat file, in next steps you will use it. 
+You also need to download [this]() .bat file.
+Paste the file into the source code folder, and double click on it.
+This action will add some files to RskJ project.
 
 ## Ensure the security chain
 Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
