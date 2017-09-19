@@ -1,13 +1,14 @@
 Here you have the steps to compile and run a RSK node on Windows. 
 This page is organized in this way:
 
-[1. Pre-requisites](#1.-pre-requisites)
+[1. Pre-requisites](#pre-requisites)
+
 2. Get the source code (RskJ)
 3. Get external dependencies
 4. Ensure the security chain
 5. Compiling and running the node
 
-## 1. Pre-requisites
+## Pre-requisites
 First of all, you will need to install:
 
 
