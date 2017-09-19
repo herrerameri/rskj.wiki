@@ -1,4 +1,3 @@
-# RSK node on Windows
 Here you have the steps to compile and run a RSK node on Windows. 
 This page is organized in this way:
 
