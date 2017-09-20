@@ -30,6 +30,7 @@ Run this command on Git command line:
 ```
 git clone --recursive https://github.com/rsksmart/rskj.git
 ```
+*Note:* it is better to download the code using a short path, like `C:/RskCode`. 
 
 ## Get external dependencies
 You also need to download [this]() .bat file.
