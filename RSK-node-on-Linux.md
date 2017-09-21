@@ -18,12 +18,12 @@ First of all, you will need to install:
 
 
 | Dependency        | Details|
-| ------------- |:-------------:|
-|[Git for Linux](https://git-scm.com/download/linux)| Command line tool|
-|[Java 8 JDK](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html) |To check if installation went correctly, check the version with command: `java-version`. Then, as admin, modify `/etc/enviroment` adding `JAVA_HOME="/usr/lib/jvm/java-8-oracle"`|
-|SDKMAN |   |To check if installation went correctly, check the version with command: `sdk version`.|
-|GRADLE| `sdk install gradle 4.1` ||
-| IntelliJ IDEA |  [IntelliJ IDEA Community](https://www.jetbrains.com/idea/download/#section=linux) | Java IDE |
+| ------------- |-------------|
+|[Git for Linux](https://git-scm.com/download/linux)| Download this command line tool|
+|[Java 8 JDK](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html) | Follow this step to install Java. To check if installation went correctly, check the version with command: `java-version`. Then, as admin, modify `/etc/enviroment` adding `JAVA_HOME="/usr/lib/jvm/java-8-oracle"`|
+|SDKMAN | To check if installation went correctly, check the version with command: `sdk version`.|
+|GRADLE| `sdk install gradle 4.1` |
+| (IntelliJ IDEA)[IntelliJ IDEA Community](https://www.jetbrains.com/idea/download/#section=linux) | Java IDE |
 
 
 ## Get the source code 
