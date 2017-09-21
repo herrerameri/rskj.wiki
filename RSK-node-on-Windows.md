@@ -44,7 +44,7 @@ After opening IDEA we need to load the RskJ project, this can be done by using t
 To do that follow the next steps:
 
 - Go to *File* -> *New* -> *Project from Existing Sources...*
-- Browse the RskJ downloaded code and select *Import project from external model* -> *Gradle*
+- Browse in the RskJ downloaded code the file `rskj\build.gradle` and select it.
 - Within the dialog select *Use default gradle wrapper* and then press *Finish*.
 
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/IdeaRskJWelcome.png)
