@@ -3,8 +3,7 @@ Compile and run your own node, step by step:
 - [On Linux]()
 - [On Mac]()
 
-Now, you have your own local node running.
-Next steps are:
+Done the above, you can:
 
 - [From one node to a mining local network]()
 - [Monitor the blockchain]()
