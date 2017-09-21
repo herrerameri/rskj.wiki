@@ -1,4 +1,4 @@
-First step is to setup and run the monitor app as explained [here].(https://github.com/rsksmart/utilities/tree/master/explorer)
+First step is to setup and run the monitor app as explained [here](https://github.com/rsksmart/utilities/tree/master/explorer).
 
 If everything is correct you will see the app running and synchronizing like this
 
