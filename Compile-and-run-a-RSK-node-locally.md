@@ -1,6 +1,6 @@
 Compile and run your own node, step by step:
 - [On Windows](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Windows)
-- [On Linux]()
+- [On Linux](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Linux)
 - [On Mac]()
 
 Done the above, you can:
