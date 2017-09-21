@@ -5,6 +5,6 @@ Compile and run your own node, step by step:
 
 Done the above, you can:
 
-- [From one node to a mining local network]()
-- [Monitor the blockchain]()
-- [Perform queries over the blockchain]()
+- [From one node to a mining local network](https://github.com/herrerameri/rskj/wiki/Running-your-own-mining-local-network)
+- [Monitor the blockchain](https://github.com/herrerameri/rskj/wiki/Monitor-the-blockchain)
+- [Perform queries over the blockchain](https://github.com/herrerameri/rskj/wiki/Queries-with-rsk-console)
