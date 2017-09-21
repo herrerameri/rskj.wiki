@@ -1,4 +1,5 @@
 Here you have the steps to compile and run a RSK node on Linux.
+
 This explanation use Bodhi Linux, on Ubuntu Linux with a Moksha desktop (it's pretty lightweight). 
 
 This page is organized in this way:
@@ -17,14 +18,13 @@ This page is organized in this way:
 First of all, you will need to install:
 
 
-| Dependency        | Details|
-| ------------- |-------------|
+|Dependency        | Details|
+|------------- |-------------|
 |[Git for Linux](https://git-scm.com/download/linux)| Download this command line tool|
-|[Java 8 JDK](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html) | Follow this step to install Java. To check if installation went correctly, check the version with command: `java-version`. Then, as admin, modify `/etc/enviroment` adding `JAVA_HOME="/usr/lib/jvm/java-8-oracle"`|
-|SDKMAN | To check if installation went correctly, check the version with command: `sdk version`.|
-|GRADLE| `sdk install gradle 4.1` |
-| (IntelliJ IDEA)[IntelliJ IDEA Community](https://www.jetbrains.com/idea/download/#section=linux) | Java IDE |
-
+|[Java 8 JDK](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html) | Follow the steps to install Java. To check if installation went correctly, check the version with command: `java-version`. Then, as admin, modify `/etc/enviroment` adding `JAVA_HOME="/usr/lib/jvm/java-8-oracle"`|
+|SDKMAN | To install `curl -s "https://get.sdkman.io" | bash` and `source "$HOME/.sdkman/bin/sdkman-init.sh"` Of course, you need `curl package` to do this. Then, to check if installation went correctly, check version with command: `sdk version`.|
+|GRADLE| Run command `sdk install gradle 4.1` |
+|(IntelliJ IDEA)[IntelliJ IDEA Community](https://www.jetbrains.com/idea/download/#section=linux)| Install this Java IDEA |
 
 ## Get the source code 
 Using the installed command-line tool Git, you need to retrieve (or clone) the RskJ Github source code from [here](https://github.com/rsksmart/rskj).
@@ -36,7 +36,7 @@ git clone --recursive https://github.com/rsksmart/rskj.git
 *Note:* it is better to download the code into a short path.
 
 ## Get external dependencies
-Before we can launch IntelliJ IDEA, we need an important step.
+Before you can launch IntelliJ IDEA, there is an important step.
 Browse in your RskJ clone directory and then launch `configure.sh` with the following terminal command:
 `./configure.sh`
 This will download and set important components (e.g. Gradle Wrapper). 
@@ -45,16 +45,19 @@ This will download and set important components (e.g. Gradle Wrapper).
 Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 
 ## Compiling and running the node
-After opening IDEA we need to load the RskJ project, this can be done by using the *Import project* option in IDEA.
-
-To do that follow the next steps:
-
-- Go to *File* -> *New* -> *Project from Existing Sources...*
-- Browse in the RskJ downloaded code the file `rskj\build.gradle` and select it.
-- Within the dialog select *Use default gradle wrapper* and then press *Finish*.
+Now, you can launch IntelliJ IDEA:
+in a terminal, and from the folder you extracter the `tar.gz, go into `idea/bin/`..
+Then, type the following command to load the script:
+```
+./idea/sh
+```
+When IntelliJ IDEA is launched you should have a window with different choices.
+- Choose *Import project*.
+- Browse in the RskJ downloaded code the file `rskj\build.gradle` and select it. Click *NEXT*.
+- Within the dialog select *Use default gradle wrapper* and then click *Finish*.
+*Keep IntelliJ IDEA opened*.
 
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/IdeaRskJWelcome.png)
-
 
 ### IDEA Build/Run configuration
 
@@ -73,6 +76,7 @@ Then set the options as shown below:
 - VM Options: -Drsk.conf.file=/path/to/rsk-sample.conf
 - Working directory: /path/to/code/rskJ
 - Use classpath of module: rskj-core_main
+- JRE need to be set as: Default (1.8 - SDK of 'rsk-core_main` module)
 
 ### Running the node
 
