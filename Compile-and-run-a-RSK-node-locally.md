@@ -1,6 +1,6 @@
 Compile and run your own node, step by step:
 - [On Windows](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Windows)
-- [On Ubuntu]()
+- [On Linux]()
 - [On Mac OS]()
 
 ## Running your own *mining* local network
