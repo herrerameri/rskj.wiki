@@ -18,9 +18,9 @@ First of all, you will need to install:
 
 | Dependency        | Link           | Details|
 | ------------- |:-------------:|:-------------:|
-|Git for Windows|[Git](https://git-scm.com/download/win)|
+|Git for Windows|[Git](https://git-scm.com/download/win)| Command line tool|
 |Java JDK 8 |  [Java 8 JDK](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) |[JAVA_HOME](https://docs.oracle.com/cd/E19509-01/820-3208/inst_cli_jdk_javahome_t/) variable needs to be set.|
-| IntelliJ IDEA |  [IntelliJ IDEA](https://www.jetbrains.com/idea/#chooseYourEdition) |
+| IntelliJ IDEA |  [IntelliJ IDEA](https://www.jetbrains.com/idea/#chooseYourEdition) | Java IDE |
 
 
 ## Get the source code 
