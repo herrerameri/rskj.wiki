@@ -1,7 +1,7 @@
 Compile and run your own node, step by step:
 - [On Windows](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Windows)
 - [On Linux]()
-- [On Mac OS]()
+- [On Mac]()
 
 ## Running your own *mining* local network
 In the previous steps we configured a single node and it was great but not very useful since the configuration used was not set for mining. As we know, mining is needed in order to publish contracts so let's configure our node to mine.
