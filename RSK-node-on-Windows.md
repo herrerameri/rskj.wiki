@@ -63,11 +63,11 @@ Then set the options as shown below:
 
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/AddNewConfig.png)
 
-- Main Class: co.rsk.Start
-- VM Options: -Drsk.conf.file=/path/to/rsk-sample.conf
-- Working directory: /path/to/code/rskJ
-- Use classpath of module: rskj-core_main
-- JRE need to be set as: Default (1.8 - SDK of `rsk-core_main` module)
+- Main Class: `co.rsk.Start`
+- VM Options: `-Drsk.conf.file=/path/to/rsk-sample.conf`
+- Working directory: `/path/to/code/rskJ`
+- Use classpath of module: `rskj-core_main`
+- JRE need to be set as: `Default (1.8 - SDK of 'rsk-core_main' module)`
 
 
 ### Running the node
