@@ -3,6 +3,7 @@ A sample configuration for mining is [miner1.conf](configs/miner1.conf).
 Don't forget to fill the missing settings in *miner1.conf* just like we did in the *RSK* configuration as is explained [here](https://github.com/rsksmart/rskj/wiki/How-to-initialize-RSK-node-configuration-file-settings).
 
 In IntelliJ IDEA, copy the existing *RSK* configuration:
+
 ![img](img/howToInstallAndRun/CopyIdeaConfig.png)
 
 And change the *VM options* for the miner node:
