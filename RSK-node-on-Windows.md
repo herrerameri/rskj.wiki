@@ -36,7 +36,8 @@ git clone --recursive https://github.com/rsksmart/rskj.git
 Now, you have to double click over the `configure.sh` file located in `rskj/` folder. It will install dependencies that the project need to compile, running over Git Bash (installed with Git for Windows -see [Pre-requisites](#pre-requisites)-).
 
 ## Ensure the security chain
-Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code). Use Git Bash to run the commands on Windows.
+Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code). 
+Use Git Bash to run the commands on Windows.
 
 ## Compiling and running the node
 After opening IDEA we need to load the RskJ project, this can be done by using the *Import project* option in IDEA.
