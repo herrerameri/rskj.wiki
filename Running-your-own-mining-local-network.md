@@ -4,6 +4,7 @@ Don't forget to fill the missing settings in *miner1.conf* just like we did in t
 
 In IntelliJ IDEA, copy the existing *RSK* configuration:
 ![img](img/howToInstallAndRun/CopyIdeaConfig.png)
+
 And change the *VM options* for the miner node:
 
 ![img](https://github.com/rsksmart/rskj/img/howToInstallAndRun/Miner1Conf.png)
