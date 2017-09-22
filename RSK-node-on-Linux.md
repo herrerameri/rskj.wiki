@@ -46,7 +46,7 @@ Ensure the security chain of the downloaded source code as explained [here](http
 
 ## Compiling and running the node
 Now, you can launch IntelliJ IDEA:
-in a terminal, and from the folder you extracter the `tar.gz, go into `idea/bin/`..
+in a terminal, and from the folder you extracted the `tar.gz`, go into `idea/bin/`.
 Then, type the following command to load the script:
 ```
 ./idea/sh
@@ -62,7 +62,7 @@ When IntelliJ IDEA is launched you should have a window with different choices.
 ### IDEA Build/Run configuration
 
 We need to create a new configuration profile to run the node from IDEA.
-Part of the configuration information that needs to be provided is related to the node itself, you can find a sample configuration file on: /classes/production/rskj-core/config/rsk-sample.conf. Some settings need to be initialized and you can learn to do that [here](https://github.com/rsksmart/rskj/wiki/How-to-initialize-RSK-node-configuration-file-settings).
+Part of the configuration information that needs to be provided is related to the node itself, you can find a sample configuration file on: `rskj/rskj-core/src/main/resources/config/rsk-sample.conf`. Some settings need to be initialized and you can learn to do that [here](https://github.com/rsksmart/rskj/wiki/How-to-initialize-RSK-node-configuration-file-settings).
 
 Next step is to create a new configuration profile on IDEA, that can be done by clicking on *Run* -> *Edit Configurations* or as shown in the following picture:
 
@@ -73,14 +73,14 @@ Then set the options as shown below:
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/AddNewConfig.png)
 
 - Main Class: `co.rsk.Start`
-- VM Options: `-Drsk.conf.file=/path/to/rsk-sample.conf`
-- Working directory: `/path/to/code/rskJ`
+- VM Options: `-Drsk.conf.file=/path-to-rsk-conf/rsk-sample.conf`
+- Working directory: `/path-to-code/rskJ`
 - Use classpath of module: `rskj-core_main`
 - JRE need to be set as: `Default (1.8 - SDK of 'rsk-core_main' module)`
 
 ### Running the node
 
-We are ready to run the node using IDEA, just press the *Start* button at the right of the configuration we've just created.
+We are ready to run the node using IDEA, just press the *Start* (green arrow) button at the right of the configuration we've just created.
 
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/Run.png)
 
