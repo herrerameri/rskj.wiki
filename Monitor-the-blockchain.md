@@ -1,10 +1,10 @@
 First step is to setup and run the monitor app as explained [here](https://github.com/rsksmart/utilities/tree/master/explorer).
 
-If everything is correct you will see the app running and synchronizing like this
+If everything is correct you will see the app running and synchronizing like this:
 
 ![ExplorerStart](img/howToInstallAndRun/ExplorerStart.png)
 
-and the welcome page as shown below
+and the welcome page as shown below:
 
 ![ExplorerBrowser](img/howToInstallAndRun/ExplorerBrowser.png)
 
