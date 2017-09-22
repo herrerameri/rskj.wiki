@@ -4,15 +4,15 @@ This explanation uses **Bodhi Linux, on Ubuntu Linux** with a Moksha desktop (it
 
 This page is organized in this way:
 
-- [Pre-requisites](#pre-requisites)
+[Pre-requisites](#pre-requisites)
 
-- [Get the source code](#get-the-source-code)
+[Get the source code](#get-the-source-code)
 
-- [Get external dependencies](#get-external-dependencies)
+[Get external dependencies](#get-external-dependencies)
 
-- [Ensure the security chain](#ensure-the-security-chain)
+[Ensure the security chain](#ensure-the-security-chain)
 
-- [Compiling and running the node](#compiling-and-running-the-node)
+[Compiling and running the node](#compiling-and-running-the-node)
 
 ## Pre-requisites
 First of all, you will need to install:
