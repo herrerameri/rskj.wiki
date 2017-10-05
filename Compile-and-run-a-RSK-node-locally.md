@@ -1,7 +1,9 @@
-Compile and run your own node, step by step:
+Compile and run your own node, step by step using IntelliJ IDEA:
 - [On Windows](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Windows)
 - [On Linux](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Linux)
 - [On Mac](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Mac)
+
+or from [command line](https://github.com/herrerameri/rskj/wiki/RSK-node-from-command-line).
 
 Done the above, you can try this tutorials:
 
