@@ -1,4 +1,4 @@
-After fulfilling the pre-requirements for your operating system ([Windows](),[],[]), you can compile and run a RSK node following this steps.
+After fulfilling the pre-requirements for your operating system ([Windows](https://github.com/herrerameri/rskj/wiki/RSK-node-on-windows),[Linux](https://github.com/herrerameri/rskj/wiki/RSK-node-on-linux),[Mac](https://github.com/herrerameri/rskj/wiki/RSK-node-on-mac)), you can compile and run a RSK node following this steps.
 
 ## Compiling and running the node
 From the root directory where the code was downloaded execute:
