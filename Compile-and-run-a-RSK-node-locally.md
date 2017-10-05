@@ -1,7 +1,9 @@
-Compile and run your own node, step by step from [command line](https://github.com/herrerameri/rskj/wiki/RSK-node-from-command-line) or using IntelliJ IDEA:
-- [On Windows](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Windows)
-- [On Linux](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Linux)
-- [On Mac](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Mac)
+Compile and run your own node, step by step from:
+- [Command line](https://github.com/herrerameri/rskj/wiki/RSK-node-from-command-line) 
+- Using IntelliJ IDEA:
+  - [On Windows](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Windows)
+  - [On Linux](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Linux)
+  - [On Mac](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Mac)
 
 Done the above, you can try this tutorials:
 
