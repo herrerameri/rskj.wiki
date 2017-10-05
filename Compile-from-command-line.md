@@ -1,4 +1,4 @@
-From the root directory where the code was downloaded execute
+From the root directory where the code was downloaded execute:
 
 `./gradlew build shadow -x test`
 
