@@ -3,7 +3,7 @@ Compile and run your own node, step by step:
 - [On Linux](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Linux)
 - [On Mac]()
 
-Done the above, you can:
+Done the above, you can try this tutorials:
 
 - [From one node to a mining local network](https://github.com/herrerameri/rskj/wiki/Running-your-own-mining-local-network)
 - [Monitor the blockchain](https://github.com/herrerameri/rskj/wiki/Monitor-the-blockchain)
