@@ -2,7 +2,7 @@ From the root directory where the code was downloaded execute
 
 `./gradlew build shadow -x test`
 
-and after building run
+and after building run:
 
 `java -Drsk.conf.file=[conf] -cp [jar] co.rsk.Start`
 
