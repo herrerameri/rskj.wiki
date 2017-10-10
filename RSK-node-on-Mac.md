@@ -2,15 +2,15 @@ Here you have the steps to compile and run a RSK node on Mac.
 
 This page is organized in this way:
 
-[Pre-requisites](#pre-requisites)
+- [Pre-requisites](#pre-requisites)
 
-[Get the source code](#get-the-source-code)
+- [Get the source code](#get-the-source-code)
 
-[Ensure the security chain](#ensure-the-security-chain)
+- [Ensure the security chain](#ensure-the-security-chain)
 
-[Get external dependencies](#get-external-dependencies)
+- [Get external dependencies](#get-external-dependencies)
 
-[Compiling and running the node](#compiling-and-running-the-node)
+- [Compiling and running the node](#compiling-and-running-the-node)
 
 ## Pre-requisites
 First of all, you will need to install:
@@ -20,8 +20,19 @@ First of all, you will need to install:
 |------------- |-------------|
 |[Git for Mac](https://git-scm.com/download/mac)| Download this Git command line tool|
 |[Java 8 JDK](https://www.java.com/es/download/mac_download.jsp) | Follow the steps to install Java. To check if installation went correctly, check the version with command: `java-version`.|
-|GRADLE| Run command `sdk install gradle 4.1` |
 |[IntelliJ IDEA Community](https://www.jetbrains.com/idea/download/#section=mac)| Install this Java IDE |
+
+To complete Java installation, you have to run the following commands on terminal:
+```bash
+➜ /usr/libexec/java_home 
+/Library/Java/JavaVirtualMachines/jdk1.7.0_17.jdk/Contents/Home
+
+➜ export JAVA_HOME=`/usr/libexec/java_home`
+
+➜ launchctl setenv JAVA_HOME `/usr/libexec/java_home`
+
+```
+
 
 ## Get the source code 
 Using the installed command-line tool Git, you need to retrieve (or clone) the RskJ Github source code from [here](https://github.com/rsksmart/rskj).
@@ -42,12 +53,7 @@ Browse in your RskJ cloned directory and then launch `configure.sh` with the fol
 This will download and set important components (e.g. Gradle Wrapper). 
 
 ## Compiling and running the node
-Now, you can launch IntelliJ IDEA:
-in a terminal, and from the folder you extracted the `tar.gz`, go into `idea/bin/`.
-Then, type the following command to load the script:
-```
-./idea/sh
-```
+Now, you can launch IntelliJ IDEA.
 When IntelliJ IDEA is launched you should have a window with different choices.
 - Choose *Import project*.
 - Browse in the RskJ downloaded code the file `rskj\build.gradle` and select it. Click *NEXT*.
