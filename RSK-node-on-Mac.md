@@ -4,11 +4,11 @@ This page is organized in this way:
 
 [Pre-requisites](#pre-requisites)
 
-[Get external dependencies](#get-external-dependencies)
-
 [Get the source code](#get-the-source-code)
 
 [Ensure the security chain](#ensure-the-security-chain)
+
+[Get external dependencies](#get-external-dependencies)
 
 [Compiling and running the node](#compiling-and-running-the-node)
 
