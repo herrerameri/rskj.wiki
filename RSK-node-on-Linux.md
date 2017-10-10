@@ -4,7 +4,7 @@ This explanation uses **Bodhi Linux, on Ubuntu Linux** with a Moksha desktop (it
 
 This page is organized in this way:
 
-[Pre-requisites](#pre-requisites)
+- [Pre-requisites](#pre-requisites)
 
 [Get the source code](#get-the-source-code)
 
