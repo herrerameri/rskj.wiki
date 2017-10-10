@@ -9,4 +9,4 @@ Done the above, you can try this tutorials:
 
 - [From one node to a mining local network](https://github.com/herrerameri/rskj/wiki/Running-your-own-mining-local-network)
 - [Monitor the blockchain](https://github.com/herrerameri/rskj/wiki/Monitor-the-blockchain)
-- [Queries over the blockchain](https://github.com/herrerameri/rskj/wiki/Queries-with-rsk-console)
+- [Smart contracts and queries over the blockchain](https://github.com/rsksmart/rskj/wiki/Testing-RSK-Smart-Contracts-using-Truffle)
