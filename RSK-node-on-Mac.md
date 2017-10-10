@@ -4,9 +4,9 @@ This page is organized in this way:
 
 [Pre-requisites](#pre-requisites)
 
-[Get the source code](#get-the-source-code)
-
 [Get external dependencies](#get-external-dependencies)
+
+[Get the source code](#get-the-source-code)
 
 [Ensure the security chain](#ensure-the-security-chain)
 
@@ -32,14 +32,14 @@ git clone --recursive https://github.com/rsksmart/rskj.git
 ```
 *Note:* it is better to download the code into a short path.
 
+## Ensure the security chain
+Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
+
 ## Get external dependencies
 Before you can launch IntelliJ IDEA, there is an important step.
 Browse in your RskJ cloned directory and then launch `configure.sh` with the following terminal command:
 `./configure.sh`
 This will download and set important components (e.g. Gradle Wrapper). 
-
-## Ensure the security chain
-Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 
 ## Compiling and running the node
 Now, you can launch IntelliJ IDEA:
