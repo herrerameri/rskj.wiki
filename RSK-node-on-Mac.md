@@ -87,7 +87,7 @@ We are ready to run the node using IDEA, just press the *Start* (green arrow) bu
 
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/Run.png)
 
-If everything is OK you should see the debug information like that
+If everything is OK you should see the debug information like that:
 
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/Running.png)
 
