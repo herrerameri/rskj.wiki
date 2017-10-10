@@ -22,7 +22,8 @@ First of all, you will need to install:
 |[Java 8 JDK](https://www.java.com/es/download/mac_download.jsp) | Follow the steps to install Java. To check if installation went correctly, check the version with command: `java-version`.|
 |[IntelliJ IDEA Community](https://www.jetbrains.com/idea/download/#section=mac)| Install this Java IDE |
 
-To complete Java installation, you have to run the following commands on terminal:
+To complete Java installation you need to configure JAVA_HOME variable. 
+You have to run the following commands on terminal:
 ```bash
 ➜ /usr/libexec/java_home 
 
