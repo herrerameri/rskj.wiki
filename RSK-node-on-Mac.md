@@ -25,7 +25,6 @@ First of all, you will need to install:
 To complete Java installation, you have to run the following commands on terminal:
 ```bash
 ➜ /usr/libexec/java_home 
-/Library/Java/JavaVirtualMachines/jdk1.7.0_17.jdk/Contents/Home
 
 ➜ export JAVA_HOME=`/usr/libexec/java_home`
 
