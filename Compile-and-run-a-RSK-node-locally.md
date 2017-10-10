@@ -1,5 +1,5 @@
-Compile and run your own node, step by step from:
-- [Command line](https://github.com/herrerameri/rskj/wiki/RSK-node-from-command-line) 
+Compile and run your own node, step by step:
+- From [Command line](https://github.com/herrerameri/rskj/wiki/RSK-node-from-command-line) 
 - Using IntelliJ IDEA:
   - [On Windows](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Windows)
   - [On Linux](https://github.com/herrerameri/rskj/wiki/RSK-node-on-Linux)
