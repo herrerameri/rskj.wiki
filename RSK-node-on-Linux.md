@@ -43,7 +43,7 @@ Ensure the security chain of the downloaded source code as explained [here](http
 ## Get external dependencies
 Before you can launch IntelliJ IDEA, there is an important step.
 Browse in your RskJ cloned directory and then launch `configure.sh` with the following terminal command:
-`./configure.sh`
+`./configure.sh`.
 This will download and set important components (e.g. Gradle Wrapper). 
 
 
@@ -87,7 +87,7 @@ We are ready to run the node using IDEA, just press the *Start* (green arrow) bu
 
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/Run.png)
 
-If everything is OK you should see the debug information like that
+If everything is OK you should see the debug information like that:
 
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/Running.png)
 
