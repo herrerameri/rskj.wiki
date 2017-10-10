@@ -6,13 +6,13 @@ This page is organized in this way:
 
 - [Pre-requisites](#pre-requisites)
 
-[Get the source code](#get-the-source-code)
+- [Get the source code](#get-the-source-code)
 
-[Ensure the security chain](#ensure-the-security-chain)
+- [Ensure the security chain](#ensure-the-security-chain)
 
-[Get external dependencies](#get-external-dependencies)
+- [Get external dependencies](#get-external-dependencies)
 
-[Compiling and running the node](#compiling-and-running-the-node)
+- [Compiling and running the node](#compiling-and-running-the-node)
 
 ## Pre-requisites
 First of all, you will need to install:
