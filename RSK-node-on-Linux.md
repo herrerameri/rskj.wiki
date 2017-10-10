@@ -37,7 +37,7 @@ git clone --recursive https://github.com/rsksmart/rskj.git
 
 ## Get external dependencies
 Before you can launch IntelliJ IDEA, there is an important step.
-Browse in your RskJ clone directory and then launch `configure.sh` with the following terminal command:
+Browse in your RskJ cloned directory and then launch `configure.sh` with the following terminal command:
 `./configure.sh`
 This will download and set important components (e.g. Gradle Wrapper). 
 
