@@ -2,7 +2,7 @@ Hello everyone! It’s a really easy-to-follow tutorial to start with RSK Smart 
 First of all, I propose you to mount your own development environment. So, you should get:
 
 | Tool| Details           |
-| ------------- |:-------------:|
+| ------------- |:-------------|
 | **[TESTRPC](https://github.com/ethereumjs/testrpc)** | an on memory blockchain |
 | **[TRUFFLE](https://github.com/trufflesuite/truffle)**| a framework to deploy and interact with deployed smarts contract|
 | **[REMIX](https://remix.ethereum.org/)**| an online solidity compiler|
