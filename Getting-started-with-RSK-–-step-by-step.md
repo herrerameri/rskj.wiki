@@ -34,3 +34,8 @@ So, we have our first smart contract!
 
 ### Module 5 - Interacting with contracts
 
+
+These are the minimum requirements that should be taken into account to run a RSK node:
+- 4 cores
+- > 4 GB RAM
+- 50 GB storage
