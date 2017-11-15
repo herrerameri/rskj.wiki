@@ -35,7 +35,17 @@ So, we have our first smart contract!
 ### Module 5 - Interacting with contracts
 
 
-These are the minimum requirements that should be taken into account to run a RSK node:
-- 4 cores
-- 4 GB RAM
-- 50 GB storage
+
+There are some ways to install and run the RSK node:
+
+ * [Using RskJ Ubuntu Package](#using-rskj-ubuntu-package)
+ 
+ * [Using RskJ Fat (or Uber) JAR](#using-rskj-fat-or-uber-jar) (or compiling it yourself).
+ 
+ * [Using RSK Docker Container](#using-docker-container)
+ 
+ * [Using AWS Marketplace AMI](#launching-the-aws-marketplace-ami)
+
+ * [Using Azure](#launching-azure)
+
+See the [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements).
