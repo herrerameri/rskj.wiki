@@ -23,8 +23,8 @@ contract HelloWorld {
 ```
 
 Note the words:
-
 `pragma`: to say which Solidity version use to compile
+
 `contract`: to say
 
 And a tip to learn: the constructor function runs once when the contract is deployed.
