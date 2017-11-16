@@ -1,5 +1,5 @@
 Hello everyone! It’s a really easy-to-follow tutorial to start with RSK Smart Contracts. It’s divided into small modules which duration are between 10 and 30 minutes, so you can organize your time and learn!
-First of all, I propose you to mount your own development environment. So, you should get/install:
+First of all, We propose you to mount your own development environment. So, you should get/install:
 
 | Tool| Details|
 | :------------- |:-------------|
@@ -27,6 +27,7 @@ And a tip to learn: the constructor runs only when the contract is created.
 So, we have our first smart contract!
 
 ### Module 2 – Deploying a smart contract on development environment (30 minutes)
+
 
 ### Module 3 – Deploying a smart contract on RSK (30 minutes)
 
