@@ -80,11 +80,11 @@ Now, you can see a new .sol file into `contracts` directory, called 'HelloWorld'
 For Truffle takes into account our contract when deploying in the blockchain, it is necessary to modify `migrations/2_deploy_contracts.js` file, adding this lines:
 
 ```
-*var HelloWorld = artifacts.require("./HelloWorld.sol");*
+var HelloWorld = artifacts.require("./HelloWorld.sol");
 
 module.exports = function(deployer) {
   ...
-  *deployer.deploy(HelloWorld);*
+  deployer.deploy(HelloWorld);
 };
 ```
 
