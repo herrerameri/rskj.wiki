@@ -35,9 +35,9 @@ truffle init
 ```
 
 This command will create a new Truffle project, basically a set of sample files organized in folders ready to use, it also includes unit tests.
+Open the created project with the editor/compiler you have.
 
 ### Verifying Truffle configuration
-
 We've mentioned early that Truffle can interact with any software that implements the RPC protocol, now we want to connect it to TestRPC, the only thing we have to configure is the port (since we are running both in our local environment) there's a file in the project root directory called *truffle.js* that look like this:
 
 ````javascript
