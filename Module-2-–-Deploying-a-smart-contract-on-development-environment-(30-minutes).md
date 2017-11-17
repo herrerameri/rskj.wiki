@@ -52,7 +52,7 @@ module.exports = {
 };
 ````
 
-check the *port* property this must match TestRPC port, in most cases it is 8545.
+check the  `port` property this must match TestRPC port, in most cases it is 8545.
 
 Now we are ready to test our project.
 
@@ -73,30 +73,28 @@ Open the console and move into the folder with the Truffle project. There, type 
 truffle create contract HelloWorld
 ```
 
-Now, you can see a new .sol file into `contracts` directory, called 'HelloWorld'
+Now, you can see a new .sol file into `contracts` directory, called 'HelloWorld':
 
 ![TruffleHelloWorld](img/TruffleHelloWorld.png)
 
-For Truffle takes into account our contract when deploying it in the blockchain, it is necessary to modify 'migrations/2_deploy_contracts.js' file, adding this lines:
+For Truffle takes into account our contract when deploying in the blockchain, it is necessary to modify `migrations/2_deploy_contracts.js` file, adding this lines:
 
 ```
-var HelloWorld = artifacts.require("./HelloWorld.sol");
+**var HelloWorld = artifacts.require("./HelloWorld.sol");**
 
 module.exports = function(deployer) {
   ...
-  deployer.deploy(HelloWorld);
+  **deployer.deploy(HelloWorld);**
 };
 ```
 
-### Playing around
-A good start point is analyze the sample code, so first let's compile it.
+### Ready for the blockchain
 
 `truffle compile` 
 
-When we run this command Truffle calls Solc compiler and compiles all the *.sol* files inside the *contracts* directory.
-
+When we run this command Truffle calls Solc compiler and compiles all the `.sol` files inside the `contracts` directory.
 After compiling our *Solidity* code becomes *bytecode* and a .json file is created for each contract inside a new directory called *build*.
+There's a `Migrations` contract that in charge of publishing our contracts in the blockchain.
 
-There's a *migrations* contract that in charge of publishing our contracts in the blockchain.
-The most important contract in the default proyect created by Truffle is called *MetaCoin*, so examine the *build* directory and open the *MetaCoin* file.
-This is just a .json file with the interface of our contract (the complete set of operations and properties of our contract) and the bytecodes that is 'runnable' part.
+Now like a magic step, this command will deploy our contract in the blockchain:
+`truffle migrate` 
