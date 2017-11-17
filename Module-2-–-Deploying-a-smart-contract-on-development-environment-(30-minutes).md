@@ -66,7 +66,27 @@ As we've mentioned when we ran `truffle init`  a new Truffle project was created
 
 and the *truffle.js* file.
 
+### Our smart hello world
+Open the console and move into the folder with the Truffle project. There, type this helper method to scaffold a new contract. Name must be camel-case:
 
+```
+truffle create contract HelloWorld
+```
+
+Now, you can see a new .sol file into `contracts` directory, called 'HelloWorld'
+
+![TruffleHelloWorld](img/TruffleHelloWorld.png)
+
+For Truffle takes into account our contract when deploying it in the blockchain, it is necessary to modify 'migrations/2_deploy_contracts.js' file, adding this lines:
+
+```
+var HelloWorld = artifacts.require("./HelloWorld.sol");
+
+module.exports = function(deployer) {
+  ...
+  deployer.deploy(HelloWorld);
+};
+```
 
 ### Playing around
 A good start point is analyze the sample code, so first let's compile it.
@@ -80,28 +100,3 @@ After compiling our *Solidity* code becomes *bytecode* and a .json file is creat
 There's a *migrations* contract that in charge of publishing our contracts in the blockchain.
 The most important contract in the default proyect created by Truffle is called *MetaCoin*, so examine the *build* directory and open the *MetaCoin* file.
 This is just a .json file with the interface of our contract (the complete set of operations and properties of our contract) and the bytecodes that is 'runnable' part.
-
-### Running tests
-
-The next command we will try is ````truffle test```` to run the unit tests that we already have, at this part Truffle will call our blockchain client, in this case TestRPC, so keep this in mind, unit tests call a lot of methods in different ways in our contracts. 
-Never run tests agains a "real" blockchain or it can take hours and costs you money.
-
-
-`truffle test`
-
-![img](img/TruffleTest.png)
-
-As you can see Truffle shows us the results of all the ran tests and their expectations.
-
-We've seen the basics of Truffle using the code provided in the sample project, but let's get a step further and create our own contract.
-
-### Our smart hello world
-Open the console and move into the folder with the Truffle project. There, type this helper method to scaffold a new contract. Name must be camel-case:
-
-```
-truffle create contract HelloWorld
-```
-
-Now, you can see a new .sol file into 'contracts' directory, called 'HelloWorld'
-
-![TruffleHelloWorld](img/TruffleHelloWorld.png)
