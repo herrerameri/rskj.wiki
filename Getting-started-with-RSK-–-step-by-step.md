@@ -4,7 +4,7 @@ First of all, We propose you to mount your own development environment. So, you 
 | Tool| Details|
 | :------------- |:-------------|
 | **[TESTRPC](https://github.com/ethereumjs/testrpc)** | on memory blockchain |
-| **ANY TEXT EDITOR** | You can find a complete list [here](https://solidity.readthedocs.io/en/develop/#available-solidity-integrations). |
+| **[ANY TEXT EDITOR](https://solidity.readthedocs.io/en/develop/#available-solidity-integrations)** | select and download one text editor |
 | **[TRUFFLE](https://github.com/trufflesuite/truffle)**| a framework to deploy and interact with deployed smart contracts|
 | **[REMIX](https://remix.ethereum.org/)**| an online Solidity compiler, open the link in browser|
 
