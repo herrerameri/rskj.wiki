@@ -1,4 +1,5 @@
-Open Remix. 
+Open Remix.
+ 
 You can see a default contract written in Solidity, the HelloWorld smart contract. Easy to understand! 
 
 <img src="img/HelloWorld.png" alt="HelloWorld" width="400px"/>
