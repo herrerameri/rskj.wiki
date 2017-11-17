@@ -1,4 +1,4 @@
-Hello everyone! It’s a really easy-to-follow tutorial to start with RSK Smart Contracts. It’s divided into small modules which duration are between 10 and 30 minutes, so you can organize your time and learn!
+Hello everyone! It’s a really easy-to-follow tutorial to start with RSK Smart Contracts. It’s divided into small modules which duration are between 10 and 40 minutes, so you can organize your time and learn!
 
 ## Development environment
 First of all, We propose you to mount your own development environment. So, you should get/install:
