@@ -4,10 +4,14 @@ First of all, We propose you to mount your own development environment. So, you 
 | Tool| Details|
 | :------------- |:-------------|
 | **[TESTRPC](https://github.com/ethereumjs/testrpc)** | on memory blockchain |
+| **ANY TEXT EDITOR** | You can find a complete list [here](https://solidity.readthedocs.io/en/develop/#available-solidity-integrations). |
 | **[TRUFFLE](https://github.com/trufflesuite/truffle)**| a framework to deploy and interact with deployed smart contracts|
 | **[REMIX](https://remix.ethereum.org/)**| an online Solidity compiler, open the link in browser|
 
 It’s a good idea to start with TestRPC because on a real blockchain we should wait miners to include our transactions on a block and then we could query over our data. With TestRPC (and because it’s a local and on memory blockchain) we would see our changes on blockchain as an instantly operation.
+
+### Module 0 - Learning about DApps and Smart Contract
+
 
 ### Module 1 – Saying hello to the smart world (10 minutes)
 1) Open Remix. 
@@ -26,15 +30,6 @@ testrpc
 ```
 Ok, now you have an on memory blockchain running on your PC.
 ![TestRPC](img/TestrpcRunning.png)
-
-You can create your contracts using any text editor but it is a good idea to use some more advanced tool, the following is a list of some of them:
-
-* Atom
-* IntelliJ IDEA
-* Visual Studio Code
-* Vim
-
-You can find a more complete list [here](https://solidity.readthedocs.io/en/develop/#available-solidity-integrations).
 
 ### Module 3 – Deploying a smart contract on RSK (30 minutes)
 
