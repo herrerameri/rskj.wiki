@@ -17,12 +17,13 @@ Ok, let's start!
 
 * [Module 1 – Saying hello to the smart world (10 minutes)](Module-1-–-Saying-hello-to-the-smart-world-(10-minutes))
 
-* [Module 2 – Deploying a smart contract on development environment (30 minutes)](Module-2-–-Deploying-a-smart-contract-on-development-environment-(30-minutes))
+* [Module 2 – Deploying a smart contract on development environment (30 minutes)](Module-2-–-Deploying-a-smart-contract-on-development-environment-(40-minutes))
 
-* [Module 3 – Deploying a smart contract on RSK (30 minutes)]()
+* [Module 3 – Adding functionality (20 minutes)]()
 
-* [Module 4 – Adding functions (20 minutes)]()
+* [Module 4 – Interacting with contracts ()]()
 
-* [Module 5 – Interacting with contracts]()
+* [Module 5 – Deploying a smart contract on RSK (30 minutes)]()
 
+* [Module 6 – Simple DApp with React ( minutes)]()
 
