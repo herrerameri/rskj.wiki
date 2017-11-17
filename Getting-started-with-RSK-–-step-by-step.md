@@ -33,7 +33,8 @@ You can create your contracts using any text editor but it is a good idea to use
 * IntelliJ IDEA
 * Visual Studio Code
 * Vim
-You can find a more complete list here.
+
+You can find a more complete list [here](https://solidity.readthedocs.io/en/develop/#available-solidity-integrations).
 
 ### Module 3 – Deploying a smart contract on RSK (30 minutes)
 
