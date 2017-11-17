@@ -23,6 +23,6 @@ Ok, let's start!
 
 * [Module 4 – Adding functions (20 minutes)]()
 
-* [Module 5 - Interacting with contracts]()
+* [Module 5 – Interacting with contracts]()
 
 
