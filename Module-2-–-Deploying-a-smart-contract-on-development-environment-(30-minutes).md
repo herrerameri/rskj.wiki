@@ -89,8 +89,19 @@ Never run tests agains a "real" blockchain or it can take hours and costs you mo
 
 `truffle test`
 
-![img](img/truffle%20test.png)
+![img](img/TruffleTest.png)
 
 As you can see Truffle shows us the results of all the ran tests and their expectations.
 
 We've seen the basics of Truffle using the code provided in the sample project, but let's get a step further and create our own contract.
+
+### Our smart hello world
+Open the console and move into the folder with the Truffle project. There, type this helper method to scaffold a new contract. Name must be camel-case:
+
+```
+truffle create contract HelloWorld
+```
+
+Now, you can see a new .sol file into 'contracts' directory, called 'HelloWorld'
+
+![TruffleHelloWorld](img/TruffleHelloWorld.png)
