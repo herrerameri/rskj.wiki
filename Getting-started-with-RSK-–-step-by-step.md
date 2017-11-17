@@ -5,9 +5,9 @@ First of all, We propose you to mount your own development environment. So, you 
 
 | Tool| Details|
 | :------------- |:-------------|
-| **[TESTRPC](https://github.com/ethereumjs/testrpc)** | TestRPC is an in-memory blockchain that provides a fast alternative to test your contracts, since you don't have to wait for mining or get Gas to publish your contracts in real network|
+| **[TESTRPC](https://github.com/ethereumjs/testrpc)** | is an in-memory blockchain that provides a fast alternative to test your contracts, since you don't have to wait for mining or get Gas to publish your contracts in real network|
 | **[EDITOR/COMPILER](https://solidity.readthedocs.io/en/develop/#available-solidity-integrations)** | select and download one from the link |
-| **[TRUFFLE](https://github.com/trufflesuite/truffle)**| Truffle is a framework that helps you write, test and deploy smart contracts. It is compatible with RSK Smart|
+| **[TRUFFLE](https://github.com/trufflesuite/truffle)**| is a framework that helps you write, test and deploy smart contracts. It is compatible with RSK Smart|
 | **[REMIX](https://remix.ethereum.org/)**| an online Solidity compiler, open the link in browser|
 
 Ok, let's start!
@@ -19,10 +19,10 @@ Ok, let's start!
 
 * [Module 2 – Deploying a smart contract on development environment (30 minutes)](Module-2-–-Deploying-a-smart-contract-on-development-environment-(30-minutes))
 
-### Module 3 – Deploying a smart contract on RSK (30 minutes)
+* [Module 3 – Deploying a smart contract on RSK (30 minutes)]()
 
-### Module 4 – Adding functions (20 minutes)
+* [Module 4 – Adding functions (20 minutes)]()
 
-### Module 5 - Interacting with contracts
+* [Module 5 - Interacting with contracts]()
 
 
