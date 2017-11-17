@@ -56,7 +56,7 @@ check the *port* property this must match TestRPC port, in most cases it is 8545
 
 Now we are ready to test our project.
 
-## Truffle project
+### Truffle project
 
 As we've mentioned when we ran `truffle init`  a new Truffle project was created, taking a look to the directory we see the *truffle.js* file that we've seen before and also 3 additional folders:
 
@@ -66,7 +66,7 @@ As we've mentioned when we ran `truffle init`  a new Truffle project was created
 
 and the *truffle.js* file.
 
-### Our smart hello world
+## Our smart HelloWorld
 Open the console and move into the folder with the Truffle project. There, type this helper method to scaffold a new contract. Name must be camel-case:
 
 ```
