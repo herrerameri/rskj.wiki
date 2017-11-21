@@ -55,8 +55,7 @@ Check the  `port` property this must match TestRPC port, in most cases it is **8
 
 ### Truffle project
 
-As we've mentioned when we ran `truffle init` a new Truffle project was created, taking a look to the directory we see the 
-`truffle.js` file that we've seen before and also 3 additional folders:
+As we've mentioned when we ran `truffle init` a new Truffle project was created, take a look at these 3 folders:
 
 * contracts: inside this folder there are sample contracts created by the `truffle init` commad, we will add our own contracts here.
 * migrations: inside this folder there's a special contract that publish the contracts.
