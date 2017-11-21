@@ -70,7 +70,8 @@ truffle create contract HelloWorld
 
 Now, you can see a new .sol file into `contracts` directory, called 'HelloWorld':
 
-![TruffleHelloWorld](img/TruffleHelloWorld.png)
+<img src="img/TruffleHelloWorld.png" width="200px"/>
+
 
 For Truffle takes into account our contract when deploying in the blockchain, it is necessary to modify `migrations/2_deploy_contracts.js` file, adding this lines:
 
@@ -88,11 +89,31 @@ Now, copy and paste the smart contract HelloWorld, that we've seen in [Module 1]
 ### Ready for the blockchain
 Now, run this command:
 
-`truffle compile` 
+```
+truffle compile
+```
 
 When we run this command Truffle calls Solc (Solidity) compiler and compiles all the `.sol` files inside the `contracts` directory.
 After compiling our Solidity code becomes **bytecode** and a .json file is created for each contract inside a new directory called *build*. 
 There's a `Migrations` contract that in charge of publishing our contracts in the blockchain.
 
 Now like a magic step, this command will deploy our contract in the blockchain:
-`truffle migrate` 
+
+```
+truffle migrate
+```
+
+![TruffleMigrate](img/trufflemigrate.png)
+
+Now, our smart contract is in the blockchain!
+
+### Get a contract reference
+Type the command in the console:
+
+```
+HelloWorld.deployed()
+```
+![TruffleDeployed](img/TruffleDeployed.png)
+
+As you can see, the contract is in the blockchain.
+In the next [module](Module-3-–-Adding-functionality-(20-minutes)) we are going to add some functions to the contract and we'll interact with them. 
