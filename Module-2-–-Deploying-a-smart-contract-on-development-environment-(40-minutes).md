@@ -89,7 +89,9 @@ Now, copy and paste the smart contract HelloWorld, that we've seen in [Module 1]
 ### Ready for the blockchain
 Now, run this command:
 
-```truffle compile```
+```
+truffle compile
+```
 
 When we run this command Truffle calls Solc (Solidity) compiler and compiles all the `.sol` files inside the `contracts` directory.
 After compiling our Solidity code becomes **bytecode** and a .json file is created for each contract inside a new directory called *build*. 
@@ -97,7 +99,9 @@ There's a `Migrations` contract that in charge of publishing our contracts in th
 
 Now like a magic step, this command will deploy our contract in the blockchain:
 
-```truffle migrate```
+```
+truffle migrate
+```
 
 ![TruffleMigrate](img/trufflemigrate.png)
 
