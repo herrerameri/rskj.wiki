@@ -17,7 +17,7 @@ Ok, let's start!
 
 * [Module 1 – Saying hello to the smart world (10 minutes)](Module-1-–-Saying-hello-to-the-smart-world-(10-minutes))
 
-* [Module 2 – Deploying a smart contract on development environment (30 minutes)](Module-2-–-Deploying-a-smart-contract-on-development-environment-(40-minutes))
+* [Module 2 – Deploying a smart contract on development environment (40 minutes)](Module-2-–-Deploying-a-smart-contract-on-development-environment-(40-minutes))
 
 * [Module 3 – Adding functionality (20 minutes)]()
 
