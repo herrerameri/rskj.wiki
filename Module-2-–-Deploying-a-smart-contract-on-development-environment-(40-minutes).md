@@ -7,7 +7,7 @@ Once TestRPC is installed in your local environment you can call it just typing:
 testrpc
 ```
 
-![img](img/TestrpcRunning.png)
+![TestRPC](img/TestrpcRunning.png)
 
 As soon as you run TestRPC you can see a list of available accounts that are already created and ready to use, and also the port where TestRPC is running. The default port is `8545`.
 
