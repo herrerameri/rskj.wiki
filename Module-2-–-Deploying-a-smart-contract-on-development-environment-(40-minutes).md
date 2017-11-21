@@ -61,8 +61,6 @@ As we've mentioned when we ran `truffle init` a new Truffle project was created,
 * migrations: inside this folder there's a special contract that publish the contracts.
 * test: here, there are the unit tests for the contracts
 
-and the `truffle.js` file.
-
 ## Our smart HelloWorld
 Open the console and move into the folder with the Truffle project. There, type this helper method to scaffold a new contract. Name must be camel-case:
 
