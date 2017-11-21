@@ -52,7 +52,7 @@ module.exports = {
 };
 ````
 
-check the  `port` property this must match TestRPC port, in most cases it is 8545.
+Check the  `port` property this must match TestRPC port, in most cases it is **8545**.
 
 Now we are ready to test our project.
 
