@@ -1,38 +1,29 @@
-Hello everyone! It’s a really easy-to-follow tutorial to start with RSK Smart Contracts. It’s divided into small modules which duration are between 10 and 30 minutes, so you can organize your time and learn!
+Hello everyone! It’s a really easy-to-follow tutorial to start with RSK Smart Contracts. It’s divided into small modules which duration are between 10 and 40 minutes, so you can organize your time and learn!
+
+## Preparing the environment
 First of all, We propose you to mount your own development environment. So, you should get/install:
 
 | Tool| Details|
 | :------------- |:-------------|
-| **[TESTRPC](https://github.com/ethereumjs/testrpc)** | on memory blockchain |
-| **[TRUFFLE](https://github.com/trufflesuite/truffle)**| a framework to deploy and interact with deployed smart contracts|
+| **[TESTRPC](https://github.com/ethereumjs/testrpc)** | is an in-memory blockchain that provides a fast alternative to test your contracts, since you don't have to wait for mining or get Gas to publish your contracts in real network|
+| **[EDITOR/COMPILER](https://solidity.readthedocs.io/en/develop/#available-solidity-integrations)** | select and download one from the link |
+| **[TRUFFLE](https://github.com/trufflesuite/truffle)**| is a framework that helps you write, test and deploy smart contracts. It is compatible with RSK Smart|
 | **[REMIX](https://remix.ethereum.org/)**| an online Solidity compiler, open the link in browser|
 
-It’s a good idea to start with TestRPC because on a real blockchain we should wait miners to include our transactions on a block and then we could query over our data. With TestRPC (and because it’s a local and on memory blockchain) we would see our changes on blockchain as an instantly operation.
+Ok, let's start!
 
-### Module 1 – Saying hello to the smart world (10 minutes)
-1) Open Remix. 
-2) You can see a default contract written in Solidity, the HelloWorld smart contract. Easy to understand! 
-```solidity
-pragma solidity ^0.4.4;
-contract HelloWorld {
+## Modules
+* [Module 0 – Learning about DApps and Smart Contract ( minutes)]()
 
-    function HelloWorld() {
-        
-    }
-}   
-```
-Note the word `pragma`. Source files can (and should) be annotated with a so-called version pragma to reject being compiled with future compiler versions that might introduce incompatible changes.
-And a tip to learn: the constructor runs only when the contract is created.
+* [Module 1 – Saying hello to the smart world (10 minutes)](Module-1-–-Saying-hello-to-the-smart-world-(10-minutes))
 
-So, we have our first smart contract!
+* [Module 2 – Deploying a smart contract on development environment (40 minutes)](Module-2-–-Deploying-a-smart-contract-on-development-environment-(40-minutes))
 
-### Module 2 – Deploying a smart contract on development environment (30 minutes)
+* [Module 3 – Adding functionality (20 minutes)]()
 
+* [Module 4 – Interacting with contracts ()]()
 
-### Module 3 – Deploying a smart contract on RSK (30 minutes)
+* [Module 5 – Deploying a smart contract on RSK (30 minutes)]()
 
-### Module 4 – Adding functions (20 minutes)
-
-### Module 5 - Interacting with contracts
-
+* [Module 6 – Simple DApp with React ( minutes)]()
 
