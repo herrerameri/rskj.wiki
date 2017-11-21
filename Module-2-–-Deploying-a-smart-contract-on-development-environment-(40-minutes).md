@@ -106,3 +106,13 @@ truffle migrate
 ![TruffleMigrate](img/trufflemigrate.png)
 
 Now, our smart contract is in the blockchain!
+
+### Get a contract reference
+Type the command in the console:
+
+```
+HelloWorld.deployed()
+```
+![TruffleDeployed](img/TruffleDeployed.png)
+
+Ok, we have 
