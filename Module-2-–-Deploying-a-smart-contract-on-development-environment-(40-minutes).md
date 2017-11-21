@@ -70,7 +70,7 @@ truffle create contract HelloWorld
 
 Now, you can see a new .sol file into `contracts` directory, called 'HelloWorld':
 
-![TruffleHelloWorld](img/TruffleHelloWorld.png)
+<img src="img/TruffleHelloWorld.png" width="400"/>
 
 For Truffle takes into account our contract when deploying in the blockchain, it is necessary to modify `migrations/2_deploy_contracts.js` file, adding this lines:
 
