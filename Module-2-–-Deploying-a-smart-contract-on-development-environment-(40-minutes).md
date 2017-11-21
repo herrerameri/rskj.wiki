@@ -54,8 +54,6 @@ module.exports = {
 
 Check the  `port` property this must match TestRPC port, in most cases it is **8545**.
 
-Now we are ready to test our project.
-
 ### Truffle project
 
 As we've mentioned when we ran `truffle init` a new Truffle project was created, taking a look to the directory we see the 
