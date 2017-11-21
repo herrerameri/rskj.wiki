@@ -9,7 +9,7 @@ testrpc
 
 ![img](img/TestrpcRunning.png)
 
-As soon as you run testrpc you can see a list of available accounts that are already created and ready to use, and also the port where TestRPC is running. The default port is *8545*.
+As soon as you run TestRPC you can see a list of available accounts that are already created and ready to use, and also the port where TestRPC is running. The default port is `8545`.
 
 We can interact with TestRPC using the RPC protocol or Web3 (this is the Ethereum compatible JavaScript API which implements the Generic JSON RPC spec, a list of the implemented methods can be found [here](https://github.com/ethereumjs/testrpc#implemented-methods)).
 
@@ -58,13 +58,14 @@ Now we are ready to test our project.
 
 ### Truffle project
 
-As we've mentioned when we ran `truffle init`  a new Truffle project was created, taking a look to the directory we see the *truffle.js* file that we've seen before and also 3 additional folders:
+As we've mentioned when we ran `truffle init` a new Truffle project was created, taking a look to the directory we see the 
+`truffle.js` file that we've seen before and also 3 additional folders:
 
 * contracts: inside this folder there are sample contracts created by the `truffle init` commad, we will add our own contracts here.
 * migrations: inside this folder there's a special contract that publish the contracts.
 * test: here, there are the unit tests for the contracts
 
-and the *truffle.js* file.
+and the `truffle.js` file.
 
 ## Our smart HelloWorld
 Open the console and move into the folder with the Truffle project. There, type this helper method to scaffold a new contract. Name must be camel-case:
@@ -88,12 +89,15 @@ module.exports = function(deployer) {
 };
 ```
 
+Now, copy and paste the smart contract HelloWorld, that we've seen in [Module 1](Module-1-–-Saying-hello-to-the-smart-world-(10-minutes)) into the `HelloWorld.sol` file.
+
 ### Ready for the blockchain
+Now, run this command:
 
 `truffle compile` 
 
-When we run this command Truffle calls Solc compiler and compiles all the `.sol` files inside the `contracts` directory.
-After compiling our *Solidity* code becomes *bytecode* and a .json file is created for each contract inside a new directory called *build*.
+When we run this command Truffle calls Solc (Solidity) compiler and compiles all the `.sol` files inside the `contracts` directory.
+After compiling our Solidity code becomes **bytecode** and a .json file is created for each contract inside a new directory called *build*. 
 There's a `Migrations` contract that in charge of publishing our contracts in the blockchain.
 
 Now like a magic step, this command will deploy our contract in the blockchain:
