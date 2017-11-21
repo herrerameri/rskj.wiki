@@ -23,7 +23,6 @@ We will use some basic truffle commands:
 ```javascript
 truffle init
 truffle compile
-truffle test
 truffle migrate
 ```
 
