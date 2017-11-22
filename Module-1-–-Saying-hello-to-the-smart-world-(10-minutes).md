@@ -10,4 +10,4 @@ And a tip to learn: the constructor runs only when the contract is created.
 
 So, we have our first smart contract!
 
-Go to the [next module](Getting-started-with-RSK-–-step-by-step).
+Go to the [next module](Getting-started-with-RSK-–-step-by-step#modules).
