@@ -8,7 +8,27 @@ Upon creation, each transaction is charged with a certain amount of gas, whose p
 We need a field to save the greeting. The getter is going to return it. The set is going to change it.
 So, the resultant code is like this:
 
-![Greeting](img/Greeting.png)
+```solc
+pragma solidity ^0.4.4;
+
+contract HelloWorld {
+    string greeting;
+    
+    function HelloWorld() {
+        greeting = "Hello smart world!";
+    }
+    
+    function getGreeting () constant returns (string) {
+        return greeting;
+    }
+    
+    function setGreeting(string _newGreeting) returns (bool success) {
+        greeting = _newGreeting;
+        return true;
+    }
+}
+```
+
 
 It's a good idea to write the code in Remix (or any online compiler) and then copy+paste it into the Truffle project. 
 
