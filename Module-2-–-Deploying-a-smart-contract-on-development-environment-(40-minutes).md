@@ -117,4 +117,4 @@ HelloWorld.deployed()
 <img src="img/TruffleDeployed.png" width="300px"/>
 
 As you can see, the contract is in the blockchain.
-In the next [module](Module-3-–-Adding-functionality-(20-minutes)) we are going to add some functions to the contract and we'll interact with them. 
+In the [next module](Module-3-–-Adding-functionality-(20-minutes)) we are going to add some functions to the contract and we'll interact with them. 
