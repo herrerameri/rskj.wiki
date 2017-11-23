@@ -21,9 +21,9 @@ Ok, let's start!
 
 * [Module 3 – Adding functionality (20 minutes)](Module-3-–-Adding-simple-functionality-(20-minutes))
 
-* [Module 4 – Interacting with contracts ()]()
+* [Module 4 – Interacting with contracts (20 minutes)](Module-4-–-Interacting-with-contracts-(20-minutes))
 
-* [Module 5 – Deploying a smart contract on RSK (30 minutes)]()
+* [Module 5 – Deploying a smart contract on RSK (30 minutes)](Module-5-–-Deploying-a-smart-contract-on-RSK-(30-minutes))
 
 * [Module 6 – Simple DApp with React ( minutes)]()
 
