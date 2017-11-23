@@ -27,4 +27,4 @@ Now let's change the greeting and get it again.
 helloWorldContract.setGreeting("Hola mundo inteligente!").then(console.log)
 helloWorldContract.getGreeting.call().then(console.log)
 ```
-![SetAndGetGreeting](img/GetGreeting.png)
+![SetAndGetGreeting](img/SetAndGetGreeting.png)
