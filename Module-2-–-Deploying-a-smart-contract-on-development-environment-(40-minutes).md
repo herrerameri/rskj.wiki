@@ -1,5 +1,5 @@
 
-### Running TestRPC
+## Running TestRPC
 
 Once TestRPC is installed in your local environment you can call it just typing:
 
