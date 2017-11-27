@@ -30,4 +30,4 @@ helloWorldContract.getGreeting.call().then(console.log)
 ![SetAndGetGreeting](img/SetAndGetGreeting.png)
 
 Great! :) 
-[Next module](Module-5-–-Deploying-a-smart-contract-on-RSK-(30-minutes)) consists on deploying the same contract but on a **RSK node**.
+[Next module](Module-5-–-Smart-contract-on-RSK-(50-minutes)) consists on deploying the same contract but on a **RSK node**.
