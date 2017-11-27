@@ -1,8 +1,7 @@
-## Connecting Truffle to RSK node
 If you don't have a RSK node running you can read [this section to know how to compile and run a node](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally) or [this section to install one](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Ginger-Testnet).
 
 ### Configure Truffle to connect to RSK Node
-We've talked before about Truffle configuration and *truffle.js*, it's time to modify this configuration file to interact with our RSK node. Open the file and change the default port to 4444 (this is the RSK node default port)
+We've talked before about Truffle configuration and *truffle.js*, it's time to modify this configuration file to interact with our RSK node. Open the file and change the default port to 4444 (this is the RSK node default port):
 
 ```` javascript
 module.exports = {
