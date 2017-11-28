@@ -52,18 +52,18 @@ If you don't have funds (you're in the Testnet for instance) you can get Smart B
 - Mining some blocks
 - Getting them from a faucet
 
-Of course we could mine some blocks but it may takes some time, so let's go to the easy way.
+Of course we could mine some blocks but it may takes some time, so let's go for the easy way.
 
 ### Using a faucet to get some Bitcoins
 
-There's a special URL intended to give you free Bitcoins to spend in the Testnet. 
+There's a special URL intended to give you free SBTC to spend in the Testnet. 
 Copy your account address and go to:
 
 [http://faucet.rsk.co/](http://faucet.rsk.co/)
 
 ![img](img/Faucet1.png)
 
-Enter your address and redeem free Bitcoins:
+Enter your address and redeem free SBTC:
 
 ![img](img/Faucet2.png)
 
