@@ -101,7 +101,7 @@ module.exports = {
 };
 ````
 
-Now just migrate the current contract we've been working so far:
+Now just migrate the current contract:
 
 ````javascript
 truffle migrate
@@ -110,60 +110,7 @@ truffle migrate
 ![img](img/trufflemigrate.png)
 
 Congratulations, you've deployed your first contract into the RSK Testnet network!
+In the [Explorer app](https://explorer.rsk.co/) you can search for your address and you will see a tx with '0x0' as a destination: **that is the contract**.
 
 ## Interacting with the contract
-
-The most important information about the contract is the address, you can see the address in the *youContractName.json* within the *build/contracts* directory
-
-And of course, we can interact with our contract and change it's state just like we did before.
-
-````javascript
-var store = null;
-StoreSomeData.deployed().then(function(instance){store = instance;});
-````
-with the instance referece just call it:
-
-```` javascript 
-store.get();
-````
-and change the state:
-
-```` javascript
-store.set(123).then(console.log);
-````
-
-````
-{ tx: '0x3809925e7927c4a7a135e2ba4009a66f39942e3182fc313c1bdcde5f3149005a',
-  receipt:
-   { transactionHash: '0x3809925e7927c4a7a135e2ba4009a66f39942e3182fc313c1bdcde5f3149005a',
-     transactionIndex: 0,
-     blockHash: '0xa2f204cc944ae19c30f53e2813f65b66f2af8d27d6200584dac9c1b7b446feaf',
-     blockNumber: 1023,
-     cumulativeGasUsed: 41605,
-     gasUsed: 41605,
-     contractAddress: null,
-     logs: [],
-     from: '0xcd2a3d9f938e13cd947ec05abc7fe734df8dd826',
-     to: '0x83c5541a6c8d2dbad642f385d8d06ca9b6c731ee',
-     root: '0x7433494a8ef15f786cdd93b83d4468582f83442c5d366b0e52b372bf19b98a16' },
-  logs: [] }
-````
-  
-
-After some time (because a new block must be created and the confirmed) we can query again:
-
-```` javascript 
-store.get();
-````
-We can also look at the same details using the [Montor tool](https://github.com/rsksmart/rskj/wiki/RSK-Smart-monitor-app).
-
-
-Now we know the basics on how to interact with RSK nodes using Truffle let's jump to the [Smart Contracts tutorial](/Creating-Smart-Contracts-in-RSK).
-
-
-
-The articles below give more information about Solidity and Smart Contracts:
-* https://medium.com/zeppelin-blog/the-hitchhikers-guide-to-smart-contracts-in-ethereum-848f08001f05
-* http://candidtim.github.io/ethereum/2016/03/24/ethereum-quick-start.html
-* https://ethereum.gitbooks.io/frontier-guide/content/writing_contract.html
-
+Now you can interact with the contract in the Testnet network, with the same commands you have used in the [previous module](Module-4-–-Interacting-with-contracts-(20-minutes))
