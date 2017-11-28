@@ -30,7 +30,7 @@ If everything is ok, you will get a response with information about how it's goi
   highestBlock: 768930 }
 ```
 
-## Check our account
+## Checking our account
 
 So far we didn't care too much about Gas or Bitcoins or anything like that, because in TestRPC we always had a new account with a big balance. Now we are a new client in the RSK Network depending if you we are working in a local network or over the Testnet we may not have a positive balance, but let's find this out.
 
@@ -47,7 +47,7 @@ web3.eth.getBalance(myAccount);
 { [String: '0'] s: 1, e: 0, c: [ 0 ] }
 ```
 
-If you don't have funds (you're in the Testnet for instance) you can get Bitcoins in two ways:
+If you don't have funds (you're in the Testnet for instance) you can get Smart Bitcoins (SBTC) in two ways:
 
 - Mining some blocks
 - Getting from a faucet
@@ -56,7 +56,8 @@ Of course we could mine some blocks but it may takes some time, so let's go to t
 
 ### Using a faucet to get some Bitcoins
 
-There's a special URL intended to give you free Bitcoins to spend in the Testnet. Copy your account address and go to:
+There's a special URL intended to give you free Bitcoins to spend in the Testnet. 
+Copy your account address and go to:
 
 [http://faucet.rsk.co/](http://faucet.rsk.co/)
 
@@ -73,6 +74,7 @@ You can see your balance to be sure you have some SBTC with any of these command
 web3.eth.toWei(web3.eth.getBalance(myAccount), 'ether');
 web3.eth.toWei(web3.eth.getBalance(web3.eth.coinbase), 'ether');
 ```
+We can also use the [Explorer app](https://explorer.rsk.co/) to check the status of the network.
 
 ## Publishing a contract
 
@@ -81,12 +83,9 @@ web3.eth.toWei(web3.eth.getBalance(web3.eth.coinbase), 'ether');
 ```
 
 We're going to repeat the same steps we did when we deployed in TestRPC but now in a real network, at this point Truffle is connected to one of the nodes.
-We can also use the [Explorer app](https://explorer.rsk.co/) to check the status of our network.
 
-If everything looks fine, we can try publishing a simple contract.
-
-## Checking Truffle configuration
-By default the miner1 account does not have funds, we need to specify the account to be used by Truffle when deploying contracts, open the *truffle.js* and set *gas* and *from* values. For gas you just need to set the value to something meanful, like 2500000. In *from* you need to specify your account address, the easier way to get this value is using the [Explorer app](https://github.com/rsksmart/utilities/tree/master/explorer).
+If everything looks fine, we can try publishing.
+We need to specify the account to be used by Truffle when deploying contracts, open the *truffle.js* and set *gas* and *from* values. For gas you just need to set the value to something meaningful, like 2500000. In *from* you need to specify your account address.
 
 ````javascript
 module.exports = {
@@ -110,7 +109,7 @@ truffle migrate
 
 ![img](img/trufflemigratersk.png)
 
-Congratulations, you've deployed your first contract into a RSK network!
+Congratulations, you've deployed your first contract into the RSK Testnet network!
 
 ## Interacting with the contract
 
