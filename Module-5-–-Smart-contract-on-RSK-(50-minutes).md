@@ -19,7 +19,7 @@ Go to the command line and call Truffle console by typing ` truffle console `.
 
 We are now connected to our RSK node, let's try something easy:
 
-```` 
+``` 
 web3.eth.syncing
 ```
 If everything is ok, you will get a response with information about how it's going the syncing of your node in the RSK Testnet, similar to:
