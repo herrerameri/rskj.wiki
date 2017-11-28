@@ -50,7 +50,7 @@ web3.eth.getBalance(myAccount);
 If you don't have funds (you're in the Testnet for instance) you can get Smart Bitcoins (SBTC) in two ways:
 
 - Mining some blocks
-- Getting from a faucet
+- Getting them from a faucet
 
 Of course we could mine some blocks but it may takes some time, so let's go to the easy way.
 
