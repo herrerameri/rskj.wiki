@@ -107,7 +107,7 @@ Now just migrate the current contract we've been working so far:
 truffle migrate
 ````
 
-![img](img/trufflemigratersk.png)
+![img](img/trufflemigrate.png)
 
 Congratulations, you've deployed your first contract into the RSK Testnet network!
 
