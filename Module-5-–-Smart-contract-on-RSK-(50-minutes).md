@@ -117,4 +117,4 @@ In the [Explorer app](https://explorer.rsk.co/) you can search for your address 
 Now you can interact with the contract in the Testnet network, using the same commands you have used in the [previous module](Module-4-–-Interacting-with-contracts-(20-minutes))
 
 
-In the [next module](Module-6-–-Simple-DApp-with-React-(50-minutes)), you can learn to make a simple DApp with the knowledge of the previous modules.
+In the [next module](Module-6-–-My-first-DApp-with-React-(50-minutes)), you can learn to make a simple DApp with the knowledge of the previous modules.
