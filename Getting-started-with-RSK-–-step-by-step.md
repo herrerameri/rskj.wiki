@@ -25,5 +25,5 @@ Ok, let's start!
 
 * [Module 5 – Smart contract on RSK (50 minutes)](Module-5-–-Smart-contract-on-RSK-(50-minutes))
 
-* [Module 6 – Simple DApp with React (50 minutes)](Module-6-–-Simple-DApp-with-React-(50-minutes))
+* [Module 6 – My first DApp with React (50 minutes)](Module-6-–-My-First-DApp-with-React-(50-minutes))
 
