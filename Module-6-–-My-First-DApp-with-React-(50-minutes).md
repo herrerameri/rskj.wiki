@@ -1,1 +1,1 @@
-d
+The idea is to create a simple DApp for parents, who want 
