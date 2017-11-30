@@ -8,7 +8,7 @@ Upon creation, each transaction is charged with a certain amount of gas, whose p
 We need a field to save the greeting. The getter is going to return it. The set is going to change it.
 So, the resultant code is like this:
 
-```solc
+```javascript
 pragma solidity ^0.4.4;
 
 contract HelloWorld {
@@ -34,7 +34,7 @@ It's a good idea to write the code in Remix (or any online compiler) and then co
 
 Now, using the following commands the contract will be re-deployed:
 
-```
+```javascript
 truffle compile
 truffle migrate --reset
 ```
