@@ -62,5 +62,9 @@ contract ChildrenWallet {
 
 ```
 
-It has some interesting parts. Let's analyze them.
-- The contract has 2 fields: an array of `WalletAllowed`, to save the places where the children can use their money; and an address called `parents`, to save the parents' address because then may be we want to restrict the adding allowed function
+It has some interesting parts. Let's analyze them:
+- The contract has 2 fields: an array of `WalletAllowed`, to save the places where the children can use their money; and an address called `parents`, to save the parents' address because later maybe we want to restrict some function for being used only for parents.
+- There's also one `struct` called `WalletAllowed`. It's like an object that represents an allowed place. 
+- On On the constructor function the parents' address is initialized (`msg.sender` is the address who creates the contract).
+
+The functions are:
