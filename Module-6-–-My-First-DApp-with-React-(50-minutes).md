@@ -111,6 +111,9 @@ So, if you want to see the `string` you should try with the command:
  web3.toAscii('0x4c69627261727900000000000000000000000000000000000000000000000000')
 ```
 We have the smart contract.
+To integrate the smart contract with our app, we'll need 2 things:
+- *The contract address* (you can get it with the command `childrenContract.address`)
+- *The ABI* (you can get it from the `/build/contracts/ChildrenWallet.json` file)
 
 The following section will teach you how you can get a frontend that will show the smart contract information on a web site.
 
@@ -142,3 +145,81 @@ It will create a directory called `children-wallet` inside the current folder.
 ...
 ```
 4) Now, type `npm install` in the console, to install these dependencies.
+5) We will write all our code in the `App.js` file, that's the main file in the app. Add the imports on the top of the file, to the libraries we have added:
+```javascript
+import Web3 from 'web3';
+import _ from 'lodash';
+```
+6) Let's start linking the app with the smart contract we have deployed:
+
+`````javascript
+var client = new Web3(new Web3.providers.HttpProvider("http://localhost:8545"));
+var contractAbi = <abi>;
+var contractAddress = '<address>';
+var contract = new client.eth.Contract(contractAbi, contractAddress); 
+`````
+** 
+Replace <abi> with your ABI, and <address> with your contract address. 
+Important! If you are not using testrpc, the port can be different (http://localhost:8545).
+**
+7) At this point, we have imported the libraries and we have a reference to the contract in the blockchain. Inside the App Component, copy and paste this code:
+
+```javascript
+
+class App extends Component {
+  constructor(props){
+    super(props)
+    this.state = {
+      names: [],
+      addresses: []
+    }
+  }
+  componentWillMount(){
+    contract.methods.getAllowedNames().call().then((promise) =>{      
+      console.log(promise)
+      this.setState({
+          names : promise         
+      });
+    }); 
+  
+    contract.methods.getAllowedAddresses().call().then((promise) =>{      
+      console.log(promise)
+      this.setState({
+          addresses : promise         
+      });
+    });      
+  }
+
+  render() {
+    var tableRows = [];
+    _.each(this.state.names, (value, index) => {
+      tableRows.push(<tr>
+                        <td>{client.utils.toAscii(this.state.names[index]).replace(/\u0000/g, '')}</td>
+                        <td>{this.state.addresses[index]}</td>
+                       </tr>
+                      )          
+    })
+    return (
+      <div className="App">
+        <header className="App-header">
+          <img src={logo} className="App-logo" alt="logo" />
+          <h1 className="App-title">Welcome to Children Wallet DAPP</h1>
+        </header>
+        <div className="App-Content">
+          <table>
+            <thead>
+              <tr>
+                <th>Names</th>
+                <th>Addresses</th>
+              </tr>
+            </thead>
+            <tbody> 
+              {tableRows}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    );
+  }
+}
+```
