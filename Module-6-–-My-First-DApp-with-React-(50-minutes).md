@@ -1,4 +1,6 @@
-The idea is to create a simple DApp for parents. They give some money to their children and wish that it can only be spent in some known and allowed places.
+The idea is to create a simple DApp for parents. 
+
+They give some money to their children and wish that it can only be spent in some known and allowed places.
 
 ## The smart contract
 Take a look at the smart contract:
