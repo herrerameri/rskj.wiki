@@ -5,7 +5,7 @@ They give some money to their children and wish that it can only be spent in som
 ## The smart contract
 Take a look at the smart contract:
 
-```solc
+````javascript
 pragma solidity ^0.4.4;
 
 contract ChildrenWallet {
@@ -64,7 +64,7 @@ contract ChildrenWallet {
   }
 }
 
-```
+````
 
 It has some interesting parts. Let's analyze them:
 - The contract has 2 fields: an array of `WalletAllowed`, to save the places where the children can use their money; and an address called `parents`, to save the parents' address because later maybe we want to restrict some function for being used only for parents.
@@ -85,7 +85,7 @@ So, let's start:
 5) Copy and paste the Solidity code that is on top inside the ChildrenWallet.sol file.
 6) Migrate (deploy) the contracts to the blockchain with `truffle migrate`.
 7) Let's add a wallet with the commands:
-```
+```javascript
 var childrenContract;
 var anAccount = web3.eth.accounts[0];
 
@@ -95,19 +95,19 @@ childrenContract.addAllowed('Library', anAccount).then(console.log)
 
 Now, let's check the wallet was added:
 
-```
+```javascript
 childrenContract.getAllowedNames.call().then(console.log)
 ```
 The result should be something similar to:
 
-```
+```javascript
 [ '0x4c69627261727900000000000000000000000000000000000000000000000000' ]
 ```
 
 and that is good, because the type of the field 'name' of `WalletAllowed` is not a `string`, it's a `bytes32[]`. 
 So, if you want to see the `string` you should try with the command:
 
-```
+```javascript
  web3.toAscii('0x4c69627261727900000000000000000000000000000000000000000000000000')
 ```
 We have the smart contract.
@@ -118,19 +118,19 @@ The following section will teach you how you can get a frontend that will show t
 You'll need [Node JS](https://nodejs.org), version >= 6.
 1) Open a console and run:
 
-```
+```javascript
 npm install -g create-react-app
 ```
 
 and:
 
-```
+```javascript
 create-react-app children-wallet
 ```
 It will create a directory called `children-wallet` inside the current folder.
 2) Open this directory with any code editor
 3) We need **web3**, that's a library to interact with the smart contracts. We will also add **lodash**, a library that will help iterating arrays. Open the `package.json` file and modify the dependencies:
-```
+```javascript
 ...
  "dependencies": {
     "react": "^16.1.1",
