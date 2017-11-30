@@ -84,11 +84,12 @@ So, let's start:
 4) Create a new contract and call it ChildrenWallet (`truffle create contract ChildrenWallet`). 
 5) Copy and paste the Solidity code that is on top inside the ChildrenWallet.sol file.
 6) Migrate (deploy) the contracts to the blockchain with `truffle migrate`.
-7) Let's add a wallet with these commands:
+7) Let's add a wallet with the commands:
 ```
 var childrenContract;
-ChildrenWallet.deployed().then(function(instance){ childrenContract = instance; })
 var anAccount = web3.eth.accounts[0];
+
+ChildrenWallet.deployed().then(function(instance){ childrenContract = instance; })
 childrenContract.addAllowed('Library', anAccount).then(console.log)
 ```
 
@@ -103,18 +104,19 @@ The result should be something similar to:
 [ '0x4c69627261727900000000000000000000000000000000000000000000000000' ]
 ```
 
-and that is ok, because the type of the field 'name' of `WalletAllowed` is not a `string`, it's a `bytes32[]`. 
+and that is good, because the type of the field 'name' of `WalletAllowed` is not a `string`, it's a `bytes32[]`. 
 So, if you want to see the `string` you should try with the command:
 
 ```
  web3.toAscii('0x4c69627261727900000000000000000000000000000000000000000000000000')
 ```
-So, we have the smart contract. 
+We have the smart contract.
+
 The following section will teach you how you can get a frontend that will show the smart contract information on a web site.
 
-## The frontend with React.js
+## A frontend, with React.js
 You'll need [Node JS](https://nodejs.org), version >= 6.
-Open a console and run:
+1) Open a console and run:
 
 ```
 npm install -g create-react-app
@@ -126,4 +128,17 @@ and:
 create-react-app children-wallet
 ```
 It will create a directory called `children-wallet` inside the current folder.
-Open this directory with any code editor
+2) Open this directory with any code editor
+3) We need **web3**, that's a library to interact with the smart contracts. We will also add **lodash**, a library that will help iterating arrays. Open the `package.json` file and modify the dependencies:
+```
+...
+ "dependencies": {
+    "react": "^16.1.1",
+    "react-dom": "^16.1.1",
+    "react-scripts": "1.0.17",
+    "lodash": "^4.17.4",
+    "web3": "^1.0.0-beta.24"
+  }
+...
+```
+4) Now, type `npm install` in the console, to install these dependencies.
