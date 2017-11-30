@@ -145,12 +145,13 @@ It will create a directory called `children-wallet` inside the current folder.
 ...
 ```
 4) Now, type `npm install` in the console, to install these dependencies.
-5) We will write all our code in the `App.js` file, that's the main file in the app. Add the imports on the top of the file, to the libraries we have added:
+5) We will write all our code in the `App.js` file, that's the main file in the app. 
+Add the imports for the libraries on the top of the file:
 ```javascript
 import Web3 from 'web3';
 import _ from 'lodash';
 ```
-6) Let's start linking the app with the smart contract we have deployed:
+6) Next to these lines, let's link the app to the smart contract we have deployed:
 
 `````javascript
 var client = new Web3(new Web3.providers.HttpProvider("http://localhost:8545"));
@@ -158,12 +159,12 @@ var contractAbi = <abi>;
 var contractAddress = '<address>';
 var contract = new client.eth.Contract(contractAbi, contractAddress); 
 `````
-* Replace <abi> with your ABI, and <address> with your contract address. *
-**Important! If you are not using testrpc, the port can be different (http://localhost:8545)**
+* Replace <abi> with your contract ABI, and <address> with your contract address.*
+**Important! If you are not using testrpc, the port can be different (change it in http://localhost:8545)**
 
 7) At this point, we have imported the libraries and we have a reference to the contract in the blockchain. Inside the App Component, copy and paste this code:
 
-```html
+```javascript
 
 class App extends Component {
   constructor(props){
@@ -222,3 +223,10 @@ class App extends Component {
   }
 }
 ```
+
+As you can see, there are calls to `getAllowedAddresses` and `getAllowedNames`, both are methods from the contract. 
+In the `render` section, there's a variable, called `tableRows` where we are creating rows for a table to see the allowed names and addresses.
+You can run the code, typing `npm start` in the console. 
+
+The result is:
+!(React1)[img/React1.png]
