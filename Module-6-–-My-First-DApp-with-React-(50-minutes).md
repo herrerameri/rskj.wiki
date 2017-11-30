@@ -231,3 +231,10 @@ You can run the code, typing `npm start` in the console.
 The result is:
 
 ![React1](img/React1.png)
+
+It's our first DApp! :) 🥇 We have read data from the smart contract.
+Now is your turn. 
+Using the other methods (`buySomething` and `addAllowed`) you can interact with the smart contract. 
+It'll be interesting if you use a field on the web site, where you can type the parameters and a button to call the smart contract. 
+
+Good luck! 
