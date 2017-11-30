@@ -158,13 +158,12 @@ var contractAbi = <abi>;
 var contractAddress = '<address>';
 var contract = new client.eth.Contract(contractAbi, contractAddress); 
 `````
-** 
-Replace <abi> with your ABI, and <address> with your contract address. 
-Important! If you are not using testrpc, the port can be different (http://localhost:8545).
-**
+* Replace <abi> with your ABI, and <address> with your contract address. *
+**Important! If you are not using testrpc, the port can be different (http://localhost:8545)**
+
 7) At this point, we have imported the libraries and we have a reference to the contract in the blockchain. Inside the App Component, copy and paste this code:
 
-```javascript
+```html
 
 class App extends Component {
   constructor(props){
