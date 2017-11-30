@@ -3,7 +3,7 @@
 
 Once TestRPC is installed in your local environment you can call it just typing:
 
-```
+```javascript
 testrpc
 ```
 
@@ -64,7 +64,7 @@ As we've mentioned when we ran `truffle init` a new Truffle project was created,
 ## Our smart HelloWorld
 Open the console and move into the folder with the Truffle project. There, type this helper method to scaffold a new contract. Name must be camel-case:
 
-```
+```javascript
 truffle create contract HelloWorld
 ```
 
@@ -75,7 +75,7 @@ Now, you can see a new .sol file into `contracts` directory, called 'HelloWorld'
 
 For Truffle takes into account our contract when deploying in the blockchain, it is necessary to modify `migrations/2_deploy_contracts.js` file, adding this lines:
 
-```
+```javascript
 var HelloWorld = artifacts.require("./HelloWorld.sol");
 
 module.exports = function(deployer) {
@@ -89,7 +89,7 @@ Now, copy and paste the smart contract HelloWorld, that we've seen in [Module 1]
 ### Ready for the blockchain
 Now, run this command:
 
-```
+```javascript
 truffle compile
 ```
 
@@ -99,7 +99,7 @@ There's a `Migrations` contract that in charge of publishing our contracts in th
 
 Now like a magic step, this command will deploy our contract in the blockchain:
 
-```
+```javascript
 truffle migrate
 ```
 
@@ -110,7 +110,7 @@ Now, our smart contract is in the blockchain!
 ### Get a contract reference
 Type the command in the console:
 
-```
+```javascript
 HelloWorld.deployed()
 ```
 
