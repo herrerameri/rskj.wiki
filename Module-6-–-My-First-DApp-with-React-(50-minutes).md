@@ -1,4 +1,6 @@
 The idea is to create a simple DApp for parents. They give some money to their children and wish that it can only be spent in some known and allowed places.
+
+### The smart contract
 Take a look at the smart contract:
 
 ```solc
@@ -68,3 +70,8 @@ It has some interesting parts. Let's analyze them:
 - On On the constructor function the parents' address is initialized (`msg.sender` is the address who creates the contract).
 
 The functions are:
+
+
+Migrate the contracts into a blockchain with `truffle migrate`.
+
+### The frontend with React.js
