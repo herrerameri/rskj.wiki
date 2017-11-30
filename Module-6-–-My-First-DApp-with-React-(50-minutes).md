@@ -230,4 +230,4 @@ You can run the code, typing `npm start` in the console.
 
 The result is:
 
-!(React1)[img/React1.png]
+![React1](img/React1.png)
