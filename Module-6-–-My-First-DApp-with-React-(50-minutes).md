@@ -1,6 +1,6 @@
 The idea is to create a simple DApp for parents. They give some money to their children and wish that it can only be spent in some known and allowed places.
 
-### The smart contract
+## The smart contract
 Take a look at the smart contract:
 
 ```solc
@@ -70,8 +70,25 @@ It has some interesting parts. Let's analyze them:
 - On On the constructor function the parents' address is initialized (`msg.sender` is the address who creates the contract).
 
 The functions are:
-
+- addAllowed: for the parents, to add an allowed place/wallet
+- getAllowedNames: to get all the allowed names
+- getAllowedAddresses: to get all the allowed addresses
+- buySomething: to know if it's possible to buy on a given address
 
 Migrate the contracts into a blockchain with `truffle migrate`.
 
-### The frontend with React.js
+## The frontend with React.js
+You'll need [Node JS](https://nodejs.org), version >= 6.
+Open a console and run:
+
+```
+npm install -g create-react-app
+```
+
+and:
+
+```
+create-react-app children-wallet
+```
+It will create a directory called `children-wallet` inside the current folder.
+Open this directory with any code editor ([Visual Studio Code](https://code.visualstudio.com/download), [Atom](https://atom.io/) or the one you have).
