@@ -39,4 +39,4 @@ truffle compile
 truffle migrate --reset
 ```
 
-In the next [Module](Getting-started-with-RSK-–-step-by-step), we are going to interact with the contract.
+In the next [Module](Module-4-–-Interacting-with-contracts-(20-minutes)), we are going to interact with the contract.
