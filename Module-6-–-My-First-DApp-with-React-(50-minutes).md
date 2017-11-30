@@ -69,15 +69,48 @@ contract ChildrenWallet {
 It has some interesting parts. Let's analyze them:
 - The contract has 2 fields: an array of `WalletAllowed`, to save the places where the children can use their money; and an address called `parents`, to save the parents' address because later maybe we want to restrict some function for being used only for parents.
 - There's also one `struct` called `WalletAllowed`. It's like an object that represents an allowed place. 
-- On On the constructor function the parents' address is initialized (`msg.sender` is the address who creates the contract).
+- On the constructor function the parents' address is initialized (`msg.sender` is the address which creates the contract).
 
 The functions are:
-- addAllowed: for the parents, to add an allowed place/wallet
-- getAllowedNames: to get all the allowed names
-- getAllowedAddresses: to get all the allowed addresses
-- buySomething: to know if it's possible to buy on a given address
+- addAllowed: for the parents, to add an allowed place/wallet.
+- getAllowedNames: to get all the allowed names.
+- getAllowedAddresses: to get all the allowed addresses.
+- buySomething: to know if it's possible to buy on a place, with a given address.
 
-Migrate the contracts into a blockchain with `truffle migrate`.
+So, let's start:
+1) On a console run `testrpc` 
+2) Create a new project with Truffle as we did before with `truffle init`.
+3) Open the project with any code editor ([Visual Studio Code](https://code.visualstudio.com/download), [Atom](https://atom.io/) or the one you have).
+4) Create a new contract and call it ChildrenWallet (`truffle create contract ChildrenWallet`). 
+5) Copy and paste the Solidity code that is on top inside the ChildrenWallet.sol file.
+6) Migrate (deploy) the contracts to the blockchain with `truffle migrate`.
+7) Let's add a wallet with these commands:
+```
+var childrenContract;
+ChildrenWallet.deployed().then(function(instance){ childrenContract = instance; })
+var anAccount = web3.eth.accounts[0];
+childrenContract.addAllowed('Library', anAccount).then(console.log)
+```
+
+Now, let's check the wallet was added:
+
+```
+childrenContract.getAllowedNames.call().then(console.log)
+```
+The result should be something similar to:
+
+```
+[ '0x4c69627261727900000000000000000000000000000000000000000000000000' ]
+```
+
+and that is ok, because the type of the field 'name' of `WalletAllowed` is not a `string`, it's a `bytes32[]`. 
+So, if you want to see the `string` you should try with the command:
+
+```
+ web3.toAscii('0x4c69627261727900000000000000000000000000000000000000000000000000')
+```
+So, we have the smart contract. 
+The following section will teach you how you can get a frontend that will show the smart contract information on a web site.
 
 ## The frontend with React.js
 You'll need [Node JS](https://nodejs.org), version >= 6.
@@ -93,4 +126,4 @@ and:
 create-react-app children-wallet
 ```
 It will create a directory called `children-wallet` inside the current folder.
-Open this directory with any code editor ([Visual Studio Code](https://code.visualstudio.com/download), [Atom](https://atom.io/) or the one you have).
+Open this directory with any code editor
