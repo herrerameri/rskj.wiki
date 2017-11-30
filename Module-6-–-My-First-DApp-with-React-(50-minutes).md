@@ -229,4 +229,5 @@ In the `render` section, there's a variable, called `tableRows` where we are cre
 You can run the code, typing `npm start` in the console. 
 
 The result is:
+
 !(React1)[img/React1.png]
