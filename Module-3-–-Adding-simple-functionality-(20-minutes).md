@@ -5,7 +5,7 @@ Let's add to our smart contract 2 functions or methods:
 **Note:**
 Upon creation, each transaction is charged with a certain amount of gas, whose purpose is to limit the amount of work that is needed to execute the transaction and to pay for this execution. In Solidity, we have to write code taking it into account.
 
-We need a field to save the greeting. The getter is going to return it. The set is going to change it.
+We need a field to save the greeting. The getter is going to return it. The setter is going to change it.
 So, the resultant code is like this:
 
 ```javascript
