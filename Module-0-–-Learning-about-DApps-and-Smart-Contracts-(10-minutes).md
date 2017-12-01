@@ -30,4 +30,8 @@ A DApp can have frontend code and user interfaces written in any language (just 
 
 One example is to use this design for a decentralized Twitter that’s resistant to censorship. Once you publish a message to the blockchain, it can’t be erased, not even by the company that created the microblogging system.
 
+
+***
+
+
 Let's start a [nice tutorial](Module-1-–-Saying-hello-to-the-smart-world-(10-minutes)) that allows you to write some smart contracts and run them into a blockchain. Also you will be able to create your first DApp.
