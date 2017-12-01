@@ -1,4 +1,4 @@
-A new model for building successful and massively scalable applications is emerging. 
+A new model for building successful and massively scalable applications is emerging!
 
 Bitcoin led the way with its open-source, peer-to-peer nature, cryptographically-stored records (blockchain), and limited number of tokens that power the use of its features.
 
@@ -19,8 +19,11 @@ Well, the simple answer is that smart contracts are not very different from trad
 ### So, what's a DApp?
 
 DApps connect users and providers directly.
+
 DApp is an abbreviated form for **_decentralized application._**
+
 DApp has its backend code running on a decentralized peer-to-peer network. Contrast this with an app where the backend code is running on centralized servers.
+
 A DApp can have frontend code and user interfaces written in any language (just like an app) that can make calls to its backend. Furthermore, its frontend can be hosted on decentralized storage such as Swarm or IPFS.
 
 > DApp = frontend + contracts
