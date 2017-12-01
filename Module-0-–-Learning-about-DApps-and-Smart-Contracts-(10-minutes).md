@@ -3,7 +3,7 @@ A new model for building successful and massively scalable applications is emerg
 Bitcoin led the way with its open-source, peer-to-peer nature, cryptographically-stored records (blockchain), and limited number of tokens that power the use of its features.
 RSK added the possibility of running **smart contracts** on Bitcoin. 
 
-![Bitcoin](img/Bitcoin.png)
+<img alt="Bitcoin" src="img/Bitcoin.png" width="300px"/>
 
 ### And what's a smart contract?
 
