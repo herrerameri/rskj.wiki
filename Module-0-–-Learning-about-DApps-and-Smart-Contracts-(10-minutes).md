@@ -4,13 +4,17 @@ Bitcoin led the way with its open-source, peer-to-peer nature, cryptographically
 
 RSK added the possibility of running **smart contracts** on Bitcoin. 
 
-<img alt="Bitcoin" src="img/Bitcoin.png" width="300px" align="center"/>
+<p align="center">
+   <img alt="Bitcoin" src="img/Bitcoin.png" width="300px" align="center"/>
+</p>
 
 ### And what's a smart contract?
 
 Well, the simple answer is that smart contracts are not very different from traditional contracts, except that they are coded and digitally recorded on the blockchain. And this last quality gives smart contracts a host of significant advantages over traditional contracts — smart contracts are **trustless, autonomous, and self-sufficient.**
 
-![SmartContract](img/SmartContract.jpg)
+<p align="center">
+   <img alt="Smart contract" src="img/SmartContract.png" width="500px" align="center"/>
+</p>
 
 ### So, what's a DApp?
 
