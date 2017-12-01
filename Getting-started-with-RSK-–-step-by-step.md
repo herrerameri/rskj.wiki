@@ -13,7 +13,7 @@ First of all, We propose you to mount your own development environment. So, you 
 Ok, let's start!
 
 ## Modules
-* [Module 0 – Learning about DApps and Smart Contracts ( minutes)]()
+* [Module 0 – Learning about DApps and Smart Contracts (10 minutes)](Module-0-–-Learning-about-DApps-and-Smart-Contracts-(10-minutes))
 
 * [Module 1 – Saying hello to the smart world (10 minutes)](Module-1-–-Saying-hello-to-the-smart-world-(10-minutes))
 
