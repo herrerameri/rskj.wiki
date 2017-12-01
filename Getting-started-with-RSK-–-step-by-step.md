@@ -1,6 +1,6 @@
 Hello everyone! It’s a really easy-to-follow tutorial to start with RSK Smart Contracts. It’s divided into small modules which duration are lower than an hour, so you can organize your time and learn!
 
-<p align="right">
+<p align="center">
 <img alt="RSK Logo" src="img/RSK.png" width="100px"/>
 </p>
 
