@@ -1,5 +1,5 @@
-## Get your Standalone RSK Node (RegTest)
 In this section you will learn how to get your own Standalone (RegTest) RSK Node.
+
 You have 2 options to start:
 - Option 1: [Create your Standalone RSK Node](#option-1---create-your-standalone-rsk-node)
 - Option 2: [Switch your TestNet RSK Node to Standalone](#option-2---switch-your-testnet-rsk-node-to-standalone)
@@ -128,7 +128,7 @@ miner {
 ```
 --- 
 
-#### The genesis block
+## The genesis block
 You can change the genesis block to get initial funds. 
 The folder resources/genesis contains several versions of genesis configuration according to the network the peer will run on. 
 The genesis file called `rsk-dev.json` allow you to start with some wallets (accounts) on your node. It has a default account called "cow" (`0xcd2a3d9f938e13cd947ec05abc7fe734df8dd826`) because it has a high balance amount to use for testing.
@@ -139,7 +139,7 @@ To start your blockchain with `rsk-dev.json` genesis, you have to get this lines
 
 Besides, if you have a previous node, you should change the `database` path (or reset it) to allow the blockchain starts empty (from block number 0), with the chosen genesis block.
 
-#### Your wallets/accounts
+## Your wallets/accounts
 Maybe you have wallets and you want to start your node and work with your own accounts. You can add accounts to the node changing the `wallet` section in the `config` file in this way:
 ```javascript
  wallet { 
