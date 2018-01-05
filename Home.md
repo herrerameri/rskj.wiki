@@ -5,4 +5,4 @@ Welcome to the rskj wiki!
 
 <img src="https://github.com/rsksmart/rskj/wiki/img/RSK.png" width="48">
 
-# Option 2 - Switch your TestNet RSK Node to Standalone
+# Your wallets/accounts
