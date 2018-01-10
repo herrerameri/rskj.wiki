@@ -10,9 +10,9 @@ There are some ways to install and run the RSK node:
 
  * [Using Azure](install-rskj-using-azure)
 
-# Utilities
+## Utilities
 
-## Bamboo Testnet
+### Bamboo Testnet
 
 * You can find the stats of the network in [Testnet RSK Stats](https://stats.testnet.rsk.co)
 
@@ -20,7 +20,7 @@ There are some ways to install and run the RSK node:
 
 * Smart BTC to use in the testnet can be easily asked in the faucet [Testnet Faucet](https://faucet.testnet.rsk.co)
 
-## Bamboo Mainnet
+### Bamboo Mainnet
 
 * You can find the stats of the network in [Mainnet RSK Stats](https://stats.rsk.co)
 
