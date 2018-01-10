@@ -1,3 +1,9 @@
+Following the instructions below you will install and run the RSK node and it will work connected to **RSK MaiNnet** (by default).
+
+Then, you can:
+- [Switch from MaiNnet to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)
+- [Get your Standalone (RegTest) node](Get-your-Standalone-RSK-Node-(RegTest))
+
 
 ## PPA
 You can install RskJ on Ubuntu using our PPAs for Ubuntu:
@@ -58,6 +64,7 @@ The installer will configure your node in the following paths:
 ```
 > Note: This installer does not include the Solidity Compiler. If you want to install it, please refer to [Solidity Docs](http://solidity.readthedocs.io/en/develop/installing-solidity.html).
 
-## Any problems?
+
+# Any problems?
 We hope our [Troubleshooting section](Troubleshooting) can help you!
 
