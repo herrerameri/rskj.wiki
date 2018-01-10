@@ -40,13 +40,13 @@ df5e863df3185d2e00f181dca4af44d34e7825b0cb2275499c6462e1d41610d3  rskj_0.4.0_zes
 
 The installer will configure your node in the following paths:
 
- * `/etc/rsk`: The directory where the config files will be placed.
+ * `/etc/rsk`: the directory where the config files will be placed.
  
- * `/usr/share/rsk`: The directory where the RskJ JAR will be placed.
+ * `/usr/share/rsk`: the directory where the RskJ JAR will be placed.
  
- * `/var/lib/rsk/database`: The directory where the database will be stored.
+ * `/var/lib/rsk/database`: the directory where the database will be stored.
  
- * `/var/log/rsk`: The directory where the logs will be stored.
+ * `/var/log/rsk`: the directory where the logs will be stored.
 
  To start the node:
  ```bash
