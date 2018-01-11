@@ -5,7 +5,7 @@ If what you need is not in this section, **please contact us** without hesitatio
 ## Index
 - ['Discovery can't be started'](#discovery-cant-be-started)
 - ['I don't see the logs'](#i-dont-see-the-logs)
-- ['Plugin with id 'witness' not found'](plugin-with-id-witnesss-not-found)
+- ['Plugin with id 'witness' not found'](#plugin-with-id-witness-not-found)
 
 ## Sections
 ### Discovery can't be started
