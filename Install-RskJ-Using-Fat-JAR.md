@@ -5,18 +5,22 @@ Then, you can:
 - [Get your Standalone (RegTest) node](Get-your-Standalone-RSK-Node-(RegTest))
 
 
-## Using RskJ Fat (or Uber) JAR
+## Install the node using RskJ Fat (or Uber) JAR
 
-The Fat JAR or Uber JAR can be [downloaded](https://github.com/rsksmart/rskj/releases) or compiled. Compilation can be done in a [reproducible way](https://github.com/rsksmart/rskj/wiki/Reproducible-Build) or [not](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally).
+The Fat JAR or Uber JAR can be [downloaded](https://github.com/rsksmart/rskj/releases) or compiled (in a [reproducible way](https://github.com/rsksmart/rskj/wiki/Reproducible-Build) or [not](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally).
 
-Once you have the JAR, you should install the [Solidity Compiler](https://github.com/rsksmart/rskj/wiki/Install-Solidity-compiler) and the Java 8 JDK.
-Also you should download the node sample config file [for mainnet](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf) or [for testnet](https://github.com/rsksmart/artifacts/blob/master/rskj-ubuntu-installer/config/testnet.conf).
+Once you have the JAR, you should install the [Solidity Compiler](https://github.com/rsksmart/rskj/wiki/Install-Solidity-compiler) and the [Java 8 JDK](https://www.java.com/es/download/).
+Also you should download the node [config file](https://github.com/rsksmart/artifacts/blob/master/rskj-ubuntu-installer/config/mainnet.conf).
 
 Next step is to complete your configuration by generating your node keys and identifiers.
-The following command creates an unique identifier for the node and generates a valid key to be used:
-
+Type this command on terminal: 
 ```bash
 $ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.GenNodeKeyId
+```
+
+It creates an unique identifier for the node and generates a valid key to be used:
+
+```bash
 {
    "privateKey": "47e50ddc101094b1a078c52507fb65d5a30cf492a69d1520e2b2a7de40c6a3ad",
    "publicKey": "0477a96a97e274113fd4519b01fa968b5706f3d2b5e70fa7a4b6c2fa09a1c6cddeca837419ba4874767cb533601f3f601976f871bc1287c35aef24e10d47254481",
@@ -24,18 +28,16 @@ $ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.GenNodeKeyId
    "nodeId": "77a96a97e274113fd4519b01fa968b5706f3d2b5e70fa7a4b6c2fa09a1c6cddeca837419ba4874767cb533601f3f601976f871bc1287c35aef24e10d47254481"
 }
 ```
-You can use the generated values to replace in the config file:
+You can use the generated values to replace in the **config file**:
 
 * `<NODE_ID>` with the generated `nodeId`
-
 * `<PRIVATE_KEY>` with the generated `privateKey`
 
 Other values that should be configured are:
 * `<DATABASE_PATH>` should be replaced with the path to the directory where the database will be stored.
+* `<SOLC_PATH>` should be replaced with the path to the Solidity Compiler binary. If you don't have it installed, you can point to a dummy executable file (example: `/bin/false`).
 
-* `<SOLC_PATH>` should be replaced with the path to the solidity compiler binary. If you don't have one compiler installed, you can point it to a dummy executable file (ex /bin/false)
-
-When everything is configured, you can run the node by executing
+When everything is configured, you can run the node by executing:
 ```bash
 $ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.Start 
 ```
