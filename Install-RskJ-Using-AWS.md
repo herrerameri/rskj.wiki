@@ -26,9 +26,9 @@ These are the steps to run the node:
 9. Review the RSK Bamboo TestNet Node configuration. Don't forget our [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements). 
     * Click **Launch**.
 
-10. When prompted, enter the key pair information. The key pair consists of a public key stored in AWS and your private key used to authenticate access to the instance. Do one of the following:
-  a. Choose an existing key pair, or
-  b. Create a new key
+10. When prompted, enter the key pair information. The key pair consists of a public key stored in AWS and your private key used to authenticate access to the instance. Choose one of the following:
+    * Choose an existing key pair
+    * Create a new key
 
 11. Click **Launch Instance**. It takes approximately 10 minutes to deploy the AMI instance. You can view the status by clicking on the Instances link on the menu. Wait for the State to show **Running** and the Status Checks to show passed.
 
