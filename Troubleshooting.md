@@ -1,15 +1,15 @@
 This section explains how to solve some problems that are known or frequent. 
 
-If what you need is not in this section, please contact us without hesitation through our [Gitter channel](https://gitter.im/rsksmart/rskj). 
+If what you need is not in this section, **please contact us** without hesitation through our [Gitter channel](https://gitter.im/rsksmart/rskj). 
 
 We will be happy to help you!
 
-## Index
+# Index
 - ['Discovery can't be started'](#discovery-cant-be-started)
 - ['I don't see the logs'](#i-dont-see-the-logs)
 - ['Plugin with id 'witness' not found'](plugin-with-id-witnesss-not-found)
 
----
+# Sections
 ### Discovery can't be started
 On Windows, if you start the node and it doesn't do anything, there is a high chance you have a problem with the UDP port of the node.
 
@@ -22,5 +22,14 @@ This will let you know which application/service is using this port.
 
 Please make sure the port of you preference is not taken by other application. If so, change the port in the config file.
 
+> Note: we are considering the possibility of changing this port (5050) in future releases to avoid this problem.
+
 ### I don't see the logs
+You can configure your own log level, following this [instructions](https://github.com/rsksmart/rskj/wiki/Configuring-RSK-node-logging-file-verbosity).
+
 ### Plugin with id witness not found
+If you have this error it's possible that you have missed to run rskj's dependencies.
+So please, follow the instructions depending on your operation system:
+- [Windows](https://github.com/rsksmart/rskj/wiki/RSK-node-on-Windows#get-external-dependencies)
+- [Mac](https://github.com/rsksmart/rskj/wiki/RSK-node-on-Mac#get-external-dependencies)
+- [Linux](https://github.com/rsksmart/rskj/wiki/RSK-node-on-Linux#get-external-dependencies)
