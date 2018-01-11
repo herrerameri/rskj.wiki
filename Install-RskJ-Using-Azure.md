@@ -22,3 +22,6 @@ You will see 4 steps:
 
 Wait for Azure to finish the deployment of the node and that's all!
 
+
+# Any problems?
+We hope our [Troubleshooting section](Troubleshooting) can help you!
