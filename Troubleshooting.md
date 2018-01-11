@@ -2,12 +2,12 @@ This section explains how to solve some problems that are known or frequent.
 
 If what you need is not in this section, **please contact us** without hesitation through our [Gitter channel](https://gitter.im/rsksmart/rskj). We will be happy to help you!
 
-# Index
+## Index
 - ['Discovery can't be started'](#discovery-cant-be-started)
 - ['I don't see the logs'](#i-dont-see-the-logs)
 - ['Plugin with id 'witness' not found'](plugin-with-id-witnesss-not-found)
 
-# Sections
+## Sections
 ### Discovery can't be started
 On Windows, if you start the node and it doesn't do anything, there is a high chance you have a problem with the UDP port of the node.
 
