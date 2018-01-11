@@ -1,0 +1,26 @@
+This section explains how to solve some problems that are known or frequent. 
+
+If what you need is not in this section, please contact us without hesitation through our [Gitter channel](https://gitter.im/rsksmart/rskj). 
+
+We will be happy to help you!
+
+## Index
+- ['Discovery can't be started'](#discovery-cant-be-started)
+- ['I don't see the logs'](#i-dont-see-the-logs)
+- ['Plugin with id 'witness' not found'](plugin-with-id-witnesss-not-found)
+
+---
+### Discovery can't be started
+On Windows, if you start the node and it doesn't do anything, there is a high chance you have a problem with the UDP port of the node.
+
+The UDP port is configured with the conf file you have to provide to the app, specifically with the value `listen.port`. By default this port is configured to `5050`.
+To check if that port is already taken by other application you can follow these steps:
+* Open a cmd console and run `netstat -ano -p UDP | findstr :5050` (or replace 5050 with the port of your preference). 
+You'll get a result with the process (if any) already using that port for UDP.
+* with the process id you got (the value at the far right) run this command `tasklist /FI "PID eq processId-you-got"`.
+This will let you know which application/service is using this port.
+
+Please make sure the port of you preference is not taken by other application. If so, change the port in the config file.
+
+### I don't see the logs
+### Plugin with id witness not found
