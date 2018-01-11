@@ -1,8 +1,6 @@
 This section explains how to solve some problems that are known or frequent. 
 
-If what you need is not in this section, **please contact us** without hesitation through our [Gitter channel](https://gitter.im/rsksmart/rskj). 
-
-We will be happy to help you!
+If what you need is not in this section, **please contact us** without hesitation through our [Gitter channel](https://gitter.im/rsksmart/rskj). We will be happy to help you!
 
 # Index
 - ['Discovery can't be started'](#discovery-cant-be-started)
