@@ -6,7 +6,7 @@ If what you need is not in this section, **please contact us** without hesitatio
 - ['Discovery can't be started'](#discovery-cant-be-started)
 - ['I don't see the logs'](#i-dont-see-the-logs)
 - ['Plugin with id 'witness' not found'](#plugin-with-id-witness-not-found)
-- ['Truffle migrate doesn't seem to work connected to RSK'](#truffle-migrate-doesnt-seem-to-work-connected-to-rsk)
+- ['Truffle doesn't seem to work connected to RSK'](#truffle-doesnt-seem-to-work-connected-to-rsk)
 
 ## Sections
 ### Discovery can't be started
