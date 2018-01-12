@@ -1,26 +1,44 @@
-Following the instructions below you will install and run the RSK node and it will work connected to **RSK MaiNnet** (by default).
+First of all, download the RSK a `Dockerfile` and `supervisord.conf` from [artifacts repo]
+(https://github.com/rsksmart/artifacts/tree/master/Dockerfiles/RSK-Node).
 
-Then, you can:
-- [Switch from MaiNnet to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)
-- [Get your Standalone (RegTest) node](Get-your-Standalone-RSK-Node-(RegTest))
-
+Inside the artifacts repo, you can choose which **type of node** you are going to install:
+- A node connected to RSK MainNet: `Dockerfile.MainNet`
+- A node connected to RSK TestNet: `Dockerfile.TestNet`
+- A node Standalone/RegTest or private network: `Dockerfile.RegTest`
 
 ## Install the node using Docker containers
 
 This only can be done in a machine that is already [running Docker](https://docs.docker.com/engine/installation/).
 
-First of all, download the RSK `Dockerfile` and `supervisord.conf` from [artifacts repo](https://github.com/rsksmart/artifacts/tree/master/Dockerfiles/RSK-Node).
-
-Then build the container by running:
-```bash
-docker build -t rsk-node .
+Then build the container by running (depending on your node's type):
+- MaiNet
+```
+docker build -t mainnet -f Dockerfile.MainNet .
+```
+- TestNet
+```
+docker build -t testnet -f Dockerfile.TestNet .
+```
+- RegTest
+```
+docker build -t regtest -f Dockerfile.RegTest .
 ```
 
-When the build finish, you have a container ready to run RSK. 
+When the build finishes, you have a container ready to run RSK. 
 
-To run the container, execute:
-```bash
-docker run -d --name rsk-node-01  -p 4444:4444 -p 50505:50505 rsk-node
+To run the container, you should execute (depending on your node's type):
+
+- MaiNet
+```
+docker run -d --name mainnet-node-01  -p 4444:4444 -p 5050:5050 mainnet
+```
+- TestNet
+```
+docker run -d --name testnet-node-01  -p 4444:4444 -p 50505:50505 testnet
+```
+- RegTest
+```
+docker run -d --name regtest-node-01  -p 4444:4444 -p 30305:30305 regtest
 ```
 
 # Any problems?
