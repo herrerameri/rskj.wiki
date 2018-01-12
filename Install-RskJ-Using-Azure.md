@@ -1,8 +1,8 @@
-We have our **Bamboo Testnet Node**.
+We have our **Bamboo Testnet Node** and **Ginger Testnet Node**.
 
 These are the steps to run the node:
 
-On Azure, create a resource. Search for *RSK Bamboo Testnet Node* and click *Create*.
+On Azure, create a resource. Search for *RSK*, choose the node's type/version and click *Create*.
 
 ![RSK-Azure](img/howToInstallAndRun/Azure-RSK-Node.png)
 
