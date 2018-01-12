@@ -3,11 +3,9 @@
 ### Get your RSK node
 - [By installing](Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta)
 - [By compiling the code](Compile-and-run-a-RSK-node-locally)
-  - [Windows](RSK-node-on-Windows)
-  - [Linux](RSK-node-on-Linux)
-  - [Mac](RSK-node-on-Mac)
+
 ***
-### Configure your node
+### Configure RSK node
 - [See minimum requirements](Node-Minimum-Requirements)
 - [Config file initialization](How-to-initialize-RSK-node-configuration-file-settings)
 - [From a merge mining pool]()
