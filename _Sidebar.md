@@ -1,5 +1,5 @@
 **[Wiki Home](Home)**
-***
+
 ### Get your RSK node
 - [By installing](Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta)
 - [By compiling the code](Compile-and-run-a-RSK-node-locally)
@@ -19,6 +19,10 @@
 - [Solidity](Install-Solidity-compiler)
 - [RSK Treeview]()
 
+### Issues
+- [Troubleshooting]()
+- [Chat with us]()
+- [Contact us]()
 
 Convert your Testnet Bitcoins to Bamboo Smart Bitcoins and viceversa
 Creating Smart Contracts in RSK
