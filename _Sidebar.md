@@ -1,8 +1,10 @@
-[Home]()
+**[Wiki Home]()**
 
-# Get your RSK node
+***
+
+### Get your RSK node
 - [By installing]()
 - [By compiling the code]()
 
-# Configure your node
+### Configure your node
 - [Infor]
