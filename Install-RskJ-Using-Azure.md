@@ -1,4 +1,4 @@
-We have our **Bamboo node** connected to MainNet (by default).
+Following the instructions below you will install and run the RSK node and it will work connected to **RSK MaiNnet** (by default). Then you can switch [to TestNet or RegTest](#Switch-from-MainNet-to-TestNet-or-RegTest-Mode).
 
 ## Install the node using Azure
 These are the steps to run the node:
