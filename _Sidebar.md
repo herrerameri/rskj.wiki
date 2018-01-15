@@ -20,6 +20,7 @@
 
 ### Issues
 - [Troubleshooting]()
+- [Report an issue](https://github.com/rsksmart/rskj/issues)
 - [Chat with us]()
 - [Contact us]()
 
