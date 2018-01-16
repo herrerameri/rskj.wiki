@@ -1,6 +1,6 @@
 Following the instructions below you will install and run the RSK node and it will work connected to **RSK MaiNnet** (by default). 
 
-Then you can [switch to TestNet or RegTest](#Switch-from-MainNet-to-TestNet-or-RegTest-Mode).
+Then you can [switch to TestNet or RegTest](#switch-from-mainnet-to-testnet-or-regtest-mode).
 
 ## Install the node using Azure
 These are the steps to run the node:
