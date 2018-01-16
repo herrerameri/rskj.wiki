@@ -1,4 +1,4 @@
-We have our Bamboo Testnet Node in [AWS Marketplace AMI](https://aws.amazon.com/marketplace/pp/B074KSBHCG?qid=1503605606214&sr=0-1&ref_=srh_res_product_title).
+We have our Bamboo Node in [AWS Marketplace AMI](https://aws.amazon.com/marketplace/pp/B074KSBHCG?qid=1503605606214&sr=0-1&ref_=srh_res_product_title).
 
 These are the steps to run the node:
 
