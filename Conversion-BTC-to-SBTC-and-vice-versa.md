@@ -38,6 +38,6 @@ This document describes the _2-way peg_ mechanism. This is for converting BTC to
  4. Wait 4000 RSK confirmations and then wait at least 10 more minutes for your funds to arrive to your BTC address.
 
 ### Notes
- 1. You can get the Federation Address using the following command:
+ 1. You can get the Federation Address invoking `getFederationAddress` method of the bridge contract at address: `0x0000000000000000000000000000000001000006` (for both: testnet and mainnet).
  2. Check that the first input should spend a P2PKH (pay to public key hash) output.
  3. Rsk addresses must start with `0x`
