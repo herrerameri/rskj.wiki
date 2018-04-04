@@ -1,4 +1,3 @@
-# BTC <-> SBTC conversion
 ### Summary
 This document describes the _2-way peg_ mechanism. This is for converting BTC to SBTC to use within the RSK Blockchain and for transfering your SBTC balance back to the BTC network.
 
