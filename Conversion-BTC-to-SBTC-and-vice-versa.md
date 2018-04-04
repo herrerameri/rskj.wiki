@@ -9,14 +9,14 @@ This document describes the _2-way peg_ mechanism. This is for converting BTC to
 
 ## Sending money from BTC to SBTC
  1. Send a BTC transaction to the Federation Address (check [Notes #1](#notes))
- 1. Obtain the BTC transaction hash ID
- 1. Open your preferred BTC block explorer (i.e. [Blocktrail](https://www.blocktrail.com/BTC))
- 1. Search for your BTC transaction (check [Notes #2](#notes))
- 1. You have to wait a minimum of 100 confirmations plus a minimum of 5 minutes for checking your SBTC balance
+ 2. Obtain the BTC transaction hash ID
+ 3. Open your preferred BTC block explorer (i.e. [Blocktrail](https://www.blocktrail.com/BTC))
+ 4. Search for your BTC transaction (check [Notes #2](#notes))
+ 5. You have to wait a minimum of 100 confirmations plus a minimum of 5 minutes for checking your SBTC balance
 
 ## Checking your SBTC balance
  1. Convert the private key to RSK format using [https://utils.rsk.co](https://utils.rsk.co) (this can be run offline), write down your RSK address
- 1. Execute this command (check [Notes #3](#notes))
+ 2. Execute this command (check [Notes #3](#notes))
 ```
   $ curl -X POST --data '{"method":"eth_getBalance", "params":["<RSKAddress>"], "jsonrpc":"2.0", "id":1}' http://<RSKNode>:<RSKNodePort>
 ```
@@ -27,15 +27,15 @@ This document describes the _2-way peg_ mechanism. This is for converting BTC to
 ```
   $ curl -X POST --data '{"method":"personal_importRawKey", "params":["<RSKConvertedPrivateKey>", "<passPhraseToEncryptPrivKey>"], "jsonrpc":"2.0", "id":1}' http://<RSKNode>:<RSKNodePort>
 ```
- 1. Unlock your account for transfers:
+ 2. Unlock your account for transfers:
 ```
   $ curl -X POST --data '{"method":"personal_unlockAccount", "params":["<RSKAddress>", "<passPhraseJustUsedToEncryptPrivKey>", ""], "jsonrpc":"2.0", "id":1}' http://<RSKNode>:<RSKNodePort>
 ```
- 1. Transfer your desired amount
+ 3. Transfer your desired amount
 ```
   $ curl -X POST --data '{"method":"eth_sendTransaction", "params":[{"from": "<RSKAddress>", "to": "0x0000000000000000000000000000000001000006", "gasPrice": 183000000, "gas": 100000, "value": <valueToReleaseInWeis>}], "jsonrpc":"2.0", "id":1}' http://<RSKNode>:<RSKNodePort>
 ```
- 1. Wait 4000 RSK confirmations and then wait at least 10 more minutes for your funds to arrive to your BTC address.
+ 4. Wait 4000 RSK confirmations and then wait at least 10 more minutes for your funds to arrive to your BTC address.
 
 ### Notes
  1. You can get the Federation Address using the following command:
